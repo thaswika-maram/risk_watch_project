@@ -1,0 +1,501 @@
+transaction_id,timestamp,amount,merchant,category,payment_method,location,user_id
+BANK_TXN_0001,2026-07-01 05:59:56,64.73,Best Buy,Electronics,Apple Pay,Domestic,USR_0734
+BANK_TXN_0002,2026-07-01 11:22:47,51.05,Home Depot,Retail,Google Pay,US,USR_0008
+BANK_TXN_0003,2026-07-01 12:17:05,33.52,Delta Airlines,Travel & Flight,Debit Card,UK,USR_0634
+BANK_TXN_0004,2026-07-01 14:00:37,52.61,Steam Games,Online Gaming,Apple Pay,US,USR_0147
+BANK_TXN_0005,2026-07-01 14:30:05,54.23,Netflix,Subscription,Google Pay,US,USR_0327
+BANK_TXN_0006,2026-07-01 14:48:58,72.7,Uber,Travel & Flight,Apple Pay,Domestic,USR_0462
+BANK_TXN_0007,2026-07-01 18:43:23,2113.0,Steam Games,Online Gaming,Credit Card,UK,USR_0010
+BANK_TXN_0008,2026-07-01 22:39:15,54.04,Best Buy,Electronics,Google Pay,US,USR_0701
+BANK_TXN_0009,2026-07-02 06:40:15,1.88,Walmart,Supermarket,Prepaid Card,Domestic,USR_0239
+BANK_TXN_0010,2026-07-02 09:10:13,25.55,Delta Airlines,Travel & Flight,Credit Card,US,USR_0579
+BANK_TXN_0011,2026-07-02 09:40:57,253.24,Home Depot,Retail,Debit Card,US,USR_0088
+BANK_TXN_0012,2026-07-02 09:54:17,20.88,Spotify,Subscription,Apple Pay,US,USR_0777
+BANK_TXN_0013,2026-07-02 11:42:58,1.22,Uber,Travel & Flight,Debit Card,CA,USR_0252
+BANK_TXN_0014,2026-07-02 13:25:27,19.53,Delta Airlines,Travel & Flight,Credit Card,Domestic,USR_0340
+BANK_TXN_0015,2026-07-02 14:11:13,10.15,Best Buy,Electronics,Credit Card,CA,USR_0898
+BANK_TXN_0016,2026-07-02 14:19:25,17.03,Netflix,Subscription,Google Pay,CA,USR_0360
+BANK_TXN_0017,2026-07-02 15:48:42,196.2,Home Depot,Retail,Debit Card,US,USR_0658
+BANK_TXN_0018,2026-07-02 15:52:09,52.04,Delta Airlines,Travel & Flight,Credit Card,UK,USR_0663
+BANK_TXN_0019,2026-07-02 16:15:27,60.0,DoorDash,Dining,Credit Card,UK,USR_0437
+BANK_TXN_0020,2026-07-03 02:46:14,135.31,CVS Pharmacy,Retail,Credit Card,UK,USR_0849
+BANK_TXN_0021,2026-07-03 09:11:31,11.46,Whole Foods,Groceries,Credit Card,UK,USR_0678
+BANK_TXN_0022,2026-07-03 11:33:46,14.11,Uber,Travel & Flight,Credit Card,CA,USR_0466
+BANK_TXN_0023,2026-07-03 12:54:38,12.12,Netflix,Subscription,Google Pay,Domestic,USR_0297
+BANK_TXN_0024,2026-07-03 14:52:29,5.05,Apple Store,Electronics,Apple Pay,UK,USR_0168
+BANK_TXN_0025,2026-07-03 15:37:23,316.45,Home Depot,Retail,Google Pay,UK,USR_0136
+BANK_TXN_0026,2026-07-03 16:07:42,42.63,CVS Pharmacy,Retail,Apple Pay,CA,USR_0343
+BANK_TXN_0027,2026-07-03 16:16:42,112.4,Nike Store,Retail,Debit Card,Domestic,USR_0614
+BANK_TXN_0028,2026-07-03 17:10:22,82.13,Best Buy,Electronics,Google Pay,Domestic,USR_0706
+BANK_TXN_0029,2026-07-03 18:03:28,86.35,Whole Foods,Groceries,Credit Card,US,USR_0451
+BANK_TXN_0030,2026-07-03 18:57:44,52.71,Spotify,Subscription,Apple Pay,US,USR_0180
+BANK_TXN_0031,2026-07-03 20:53:32,35.03,CVS Pharmacy,Retail,Apple Pay,CA,USR_0366
+BANK_TXN_0032,2026-07-03 22:05:42,127.92,Steam Games,Online Gaming,Credit Card,CA,USR_0082
+BANK_TXN_0033,2026-07-04 08:18:07,103.85,Amazon,Retail,Credit Card,US,USR_0815
+BANK_TXN_0034,2026-07-04 09:06:05,87.98,Target,Retail,Credit Card,VPN,USR_0230
+BANK_TXN_0035,2026-07-04 09:33:03,94.94,Shell Gas,Gas Station,Bank Transfer,UK,USR_0177
+BANK_TXN_0036,2026-07-04 10:32:49,58.05,Shell Gas,Gas Station,Apple Pay,Domestic,USR_0231
+BANK_TXN_0037,2026-07-04 14:03:45,22.63,Netflix,Subscription,Debit Card,UK,USR_0428
+BANK_TXN_0038,2026-07-04 16:09:52,41.84,Whole Foods,Groceries,Debit Card,US,USR_0481
+BANK_TXN_0039,2026-07-04 17:58:20,1.44,Spotify,Subscription,Apple Pay,UK,USR_0464
+BANK_TXN_0040,2026-07-04 19:15:34,142.1,Spotify,Subscription,Google Pay,Domestic,USR_0014
+BANK_TXN_0041,2026-07-05 01:19:31,34.51,Walmart,Supermarket,Debit Card,CA,USR_0087
+BANK_TXN_0042,2026-07-05 02:59:01,98.51,CVS Pharmacy,Retail,Google Pay,UK,USR_0525
+BANK_TXN_0043,2026-07-05 09:32:04,4.36,DoorDash,Dining,Google Pay,CA,USR_0030
+BANK_TXN_0044,2026-07-05 10:03:38,48.59,Walmart,Supermarket,Apple Pay,US,USR_0379
+BANK_TXN_0045,2026-07-05 10:15:18,54.02,Apple Store,Electronics,Debit Card,UK,USR_0790
+BANK_TXN_0046,2026-07-05 13:17:23,30.64,Best Buy,Electronics,Bank Transfer,Domestic,USR_0713
+BANK_TXN_0047,2026-07-05 14:30:34,66.39,Spotify,Subscription,Google Pay,CA,USR_0396
+BANK_TXN_0048,2026-07-05 14:59:40,65.71,Delta Airlines,Travel & Flight,Google Pay,UK,USR_0382
+BANK_TXN_0049,2026-07-05 15:14:27,84.44,Costco,Supermarket,Google Pay,UK,USR_0705
+BANK_TXN_0050,2026-07-05 15:53:55,50.96,Best Buy,Electronics,Apple Pay,US,USR_0210
+BANK_TXN_0051,2026-07-05 16:59:41,28.38,Steam Games,Online Gaming,Google Pay,US,USR_0512
+BANK_TXN_0052,2026-07-05 17:18:52,27.89,Nike Store,Retail,Credit Card,Domestic,USR_0706
+BANK_TXN_0053,2026-07-05 18:57:51,35.39,Amazon,Retail,Google Pay,US,USR_0590
+BANK_TXN_0054,2026-07-05 19:32:51,35.03,CVS Pharmacy,Retail,Google Pay,CA,USR_0203
+BANK_TXN_0055,2026-07-05 22:30:40,14.71,CVS Pharmacy,Retail,Bank Transfer,CA,USR_0459
+BANK_TXN_0056,2026-07-05 22:53:37,5.99,DoorDash,Dining,Credit Card,US,USR_0253
+BANK_TXN_0057,2026-07-05 23:29:16,22.08,CVS Pharmacy,Retail,Google Pay,EU,USR_0227
+BANK_TXN_0058,2026-07-06 08:32:23,99.75,Best Buy,Electronics,Credit Card,Domestic,USR_0248
+BANK_TXN_0059,2026-07-06 08:59:25,7.77,Home Depot,Retail,Google Pay,Domestic,USR_0719
+BANK_TXN_0060,2026-07-06 09:49:49,55.83,Amazon,Retail,Debit Card,CA,USR_0037
+BANK_TXN_0061,2026-07-06 11:35:52,25.04,Netflix,Subscription,Apple Pay,US,USR_0459
+BANK_TXN_0062,2026-07-06 13:06:28,52.19,Home Depot,Retail,Apple Pay,UK,USR_0822
+BANK_TXN_0063,2026-07-06 17:11:39,4636.31,Apex Electronics HK,Electronics,Credit Card,Offshore,USR_0714
+BANK_TXN_0064,2026-07-06 18:13:54,61.33,Home Depot,Retail,Google Pay,CA,USR_0793
+BANK_TXN_0065,2026-07-06 20:57:05,28.77,Walmart,Supermarket,Google Pay,CA,USR_0230
+BANK_TXN_0066,2026-07-06 22:57:16,2026.19,Digital Gift Cards Direct,Gift Cards,Virtual Card,Offshore,USR_0178
+BANK_TXN_0067,2026-07-06 23:57:52,4.86,Nike Store,Retail,Google Pay,Domestic,USR_0727
+BANK_TXN_0068,2026-07-07 02:41:50,481.29,Apex Electronics HK,Electronics,Prepaid Card,Anonymous Proxy,USR_BURST_ATTACK
+BANK_TXN_0069,2026-07-07 06:05:56,9.52,Home Depot,Retail,Debit Card,UK,USR_0308
+BANK_TXN_0070,2026-07-07 06:29:06,11.12,Amazon,Retail,Google Pay,UK,USR_0383
+BANK_TXN_0071,2026-07-07 06:40:27,82.66,Costco,Supermarket,Credit Card,CA,USR_0118
+BANK_TXN_0072,2026-07-07 09:46:13,13.39,Spotify,Subscription,Debit Card,UK,USR_0825
+BANK_TXN_0073,2026-07-07 10:09:39,27.35,Apple Store,Electronics,Google Pay,CA,USR_0100
+BANK_TXN_0074,2026-07-07 10:58:12,70.97,Steam Games,Online Gaming,Apple Pay,US,USR_0081
+BANK_TXN_0075,2026-07-07 11:15:18,214.01,Costco,Supermarket,Credit Card,CA,USR_0881
+BANK_TXN_0076,2026-07-07 14:12:31,20.96,Best Buy,Electronics,Apple Pay,UK,USR_0839
+BANK_TXN_0077,2026-07-07 14:28:20,44.63,Delta Airlines,Travel & Flight,Debit Card,UK,USR_0302
+BANK_TXN_0078,2026-07-07 15:20:28,13.52,CVS Pharmacy,Retail,Google Pay,CA,USR_0119
+BANK_TXN_0079,2026-07-07 17:04:53,118.23,DoorDash,Dining,Debit Card,Domestic,USR_0476
+BANK_TXN_0080,2026-07-07 19:24:55,30.17,Uber,Travel & Flight,Debit Card,Domestic,USR_0698
+BANK_TXN_0081,2026-07-08 02:15:42,30.45,Nike Store,Retail,Apple Pay,Domestic,USR_0828
+BANK_TXN_0082,2026-07-08 05:40:42,56.7,Netflix,Subscription,Apple Pay,UK,USR_0115
+BANK_TXN_0083,2026-07-08 09:49:17,19.12,Costco,Supermarket,Apple Pay,US,USR_0081
+BANK_TXN_0084,2026-07-08 12:23:54,34.16,Best Buy,Electronics,Apple Pay,CA,USR_0541
+BANK_TXN_0085,2026-07-08 14:30:36,255.43,Starbucks,Dining,Debit Card,US,USR_0748
+BANK_TXN_0086,2026-07-08 15:05:26,38.65,Shell Gas,Gas Station,Credit Card,Domestic,USR_0359
+BANK_TXN_0087,2026-07-08 15:17:56,11.43,Apple Store,Electronics,Debit Card,CA,USR_0632
+BANK_TXN_0088,2026-07-08 15:41:33,13.63,CVS Pharmacy,Retail,Debit Card,CA,USR_0282
+BANK_TXN_0089,2026-07-08 19:53:44,97.81,Walmart,Supermarket,Google Pay,US,USR_0771
+BANK_TXN_0090,2026-07-08 21:12:20,63.14,Starbucks,Dining,Debit Card,US,USR_0656
+BANK_TXN_0091,2026-07-09 01:29:11,149.36,Spotify,Subscription,Debit Card,Domestic,USR_0661
+BANK_TXN_0092,2026-07-09 05:25:31,45.21,Uber,Travel & Flight,Google Pay,UK,USR_0815
+BANK_TXN_0093,2026-07-09 09:09:47,40.78,Costco,Supermarket,Debit Card,UK,USR_0669
+BANK_TXN_0094,2026-07-09 10:17:02,11.35,Whole Foods,Groceries,Bank Transfer,US,USR_0498
+BANK_TXN_0095,2026-07-09 10:48:24,28.35,Walmart,Supermarket,Debit Card,CA,USR_0158
+BANK_TXN_0096,2026-07-09 11:01:43,12.14,Walmart,Supermarket,Debit Card,CA,USR_0651
+BANK_TXN_0097,2026-07-09 11:17:51,16.12,Starbucks,Dining,Apple Pay,CA,USR_0623
+BANK_TXN_0098,2026-07-09 11:41:34,35.68,DoorDash,Dining,Google Pay,Domestic,USR_0088
+BANK_TXN_0099,2026-07-09 12:29:47,58.27,Steam Games,Online Gaming,Google Pay,US,USR_0336
+BANK_TXN_0100,2026-07-09 13:41:40,31.05,Target,Retail,Apple Pay,CA,USR_0707
+BANK_TXN_0101,2026-07-09 18:31:11,200.77,Spotify,Subscription,Credit Card,CA,USR_0512
+BANK_TXN_0102,2026-07-09 18:54:07,7.54,Starbucks,Dining,Credit Card,CA,USR_0279
+BANK_TXN_0103,2026-07-09 19:51:32,315.83,Amazon,Retail,Credit Card,US,USR_0629
+BANK_TXN_0104,2026-07-09 20:00:50,16.41,Amazon,Retail,Debit Card,UK,USR_0593
+BANK_TXN_0105,2026-07-09 22:28:21,21.28,Costco,Supermarket,Google Pay,CA,USR_0781
+BANK_TXN_0106,2026-07-10 04:49:09,4210.24,Apex Electronics HK,Electronics,Virtual Card,Offshore,USR_0192
+BANK_TXN_0107,2026-07-10 09:15:19,148.17,Whole Foods,Groceries,Google Pay,Domestic,USR_0347
+BANK_TXN_0108,2026-07-10 12:12:49,124.02,DoorDash,Dining,Debit Card,UK,USR_0706
+BANK_TXN_0109,2026-07-10 16:20:05,51.21,Uber,Travel & Flight,Apple Pay,CA,USR_0477
+BANK_TXN_0110,2026-07-10 17:03:55,11.77,Uber,Travel & Flight,Credit Card,CA,USR_0844
+BANK_TXN_0111,2026-07-10 17:31:24,37.94,Nike Store,Retail,Debit Card,US,USR_0119
+BANK_TXN_0112,2026-07-10 17:39:52,21.46,Spotify,Subscription,Debit Card,Domestic,USR_0447
+BANK_TXN_0113,2026-07-10 20:28:57,1.53,Starbucks,Dining,Credit Card,UK,USR_0322
+BANK_TXN_0114,2026-07-10 22:23:11,73.46,CVS Pharmacy,Retail,Debit Card,UK,USR_0498
+BANK_TXN_0115,2026-07-11 09:12:08,17.56,CVS Pharmacy,Retail,Apple Pay,CA,USR_0725
+BANK_TXN_0116,2026-07-11 10:22:57,119.43,Apple Store,Electronics,Apple Pay,Domestic,USR_0504
+BANK_TXN_0117,2026-07-11 10:25:40,18.25,CVS Pharmacy,Retail,Apple Pay,Domestic,USR_0329
+BANK_TXN_0118,2026-07-11 10:47:20,53.27,Uber,Travel & Flight,Credit Card,US,USR_0621
+BANK_TXN_0119,2026-07-11 11:11:19,1.77,Steam Games,Online Gaming,Google Pay,CA,USR_0377
+BANK_TXN_0120,2026-07-11 11:25:03,34.97,Whole Foods,Groceries,Apple Pay,UK,USR_0363
+BANK_TXN_0121,2026-07-11 13:45:46,27.41,Costco,Supermarket,Apple Pay,US,USR_0731
+BANK_TXN_0122,2026-07-11 14:35:05,138.61,Shell Gas,Gas Station,Debit Card,CA,USR_0845
+BANK_TXN_0123,2026-07-11 15:28:07,91.33,Netflix,Subscription,Credit Card,Domestic,USR_0033
+BANK_TXN_0124,2026-07-11 17:28:09,29.53,Walmart,Supermarket,Debit Card,CA,USR_0445
+BANK_TXN_0125,2026-07-11 17:45:31,12.43,DoorDash,Dining,Debit Card,Domestic,USR_0454
+BANK_TXN_0126,2026-07-11 18:26:48,3753.47,Luxury Timepieces Direct,Jewelry,Virtual Card,High-Risk Intl,USR_0796
+BANK_TXN_0127,2026-07-12 01:46:16,1427.64,BitPay Escrow,Cryptocurrency,Crypto,Anonymous Proxy,USR_BURST_ATTACK
+BANK_TXN_0128,2026-07-12 07:37:50,36.14,Steam Games,Online Gaming,Bank Transfer,UK,USR_0054
+BANK_TXN_0129,2026-07-12 11:12:48,52.37,Shell Gas,Gas Station,Credit Card,US,USR_0570
+BANK_TXN_0130,2026-07-12 12:08:16,73.72,Shell Gas,Gas Station,Credit Card,US,USR_0539
+BANK_TXN_0131,2026-07-12 14:18:26,11.67,CVS Pharmacy,Retail,Debit Card,Domestic,USR_0187
+BANK_TXN_0132,2026-07-12 15:16:42,3.95,Best Buy,Electronics,Google Pay,UK,USR_0697
+BANK_TXN_0133,2026-07-12 15:42:11,37.88,Delta Airlines,Travel & Flight,Debit Card,Domestic,USR_0084
+BANK_TXN_0134,2026-07-12 16:57:25,152.06,Home Depot,Retail,Bank Transfer,UK,USR_0226
+BANK_TXN_0135,2026-07-12 23:03:10,1204.45,Luxury Timepieces Direct,Jewelry,Crypto,Anonymous Proxy,USR_BURST_ATTACK
+BANK_TXN_0136,2026-07-12 23:18:51,99.4,Netflix,Subscription,Debit Card,UK,USR_0023
+BANK_TXN_0137,2026-07-13 07:38:45,81.39,Costco,Supermarket,Debit Card,UK,USR_0159
+BANK_TXN_0138,2026-07-13 08:13:24,9.19,CVS Pharmacy,Retail,Debit Card,CA,USR_0679
+BANK_TXN_0139,2026-07-13 10:32:05,52.18,Walmart,Supermarket,Debit Card,Domestic,USR_0214
+BANK_TXN_0140,2026-07-13 14:13:27,1467.37,Steam Games,Online Gaming,Apple Pay,US,USR_0880
+BANK_TXN_0141,2026-07-13 14:58:48,4.82,CVS Pharmacy,Retail,Google Pay,UK,USR_0022
+BANK_TXN_0142,2026-07-13 15:05:55,156.89,Delta Airlines,Travel & Flight,Google Pay,Domestic,USR_0255
+BANK_TXN_0143,2026-07-13 16:03:12,9.26,Whole Foods,Groceries,Bank Transfer,UK,USR_0336
+BANK_TXN_0144,2026-07-13 18:23:38,12.45,Starbucks,Dining,Debit Card,CA,USR_0769
+BANK_TXN_0145,2026-07-14 06:23:46,7.29,CVS Pharmacy,Retail,Debit Card,US,USR_0736
+BANK_TXN_0146,2026-07-14 06:57:44,51.81,Uber,Travel & Flight,Google Pay,CA,USR_0514
+BANK_TXN_0147,2026-07-14 08:34:03,90.88,Steam Games,Online Gaming,Google Pay,US,USR_0606
+BANK_TXN_0148,2026-07-14 14:25:46,24.98,Uber,Travel & Flight,Google Pay,UK,USR_0224
+BANK_TXN_0149,2026-07-14 16:05:01,77.68,Netflix,Subscription,Google Pay,CA,USR_0521
+BANK_TXN_0150,2026-07-14 16:56:03,29.51,CVS Pharmacy,Retail,Credit Card,CA,USR_0125
+BANK_TXN_0151,2026-07-14 17:03:39,60.7,Home Depot,Retail,Debit Card,UK,USR_0269
+BANK_TXN_0152,2026-07-14 18:43:02,47.71,Apple Store,Electronics,Google Pay,UK,USR_0490
+BANK_TXN_0153,2026-07-14 18:51:27,29.05,Netflix,Subscription,Bank Transfer,US,USR_0699
+BANK_TXN_0154,2026-07-14 20:49:23,141.69,Uber,Travel & Flight,Google Pay,Domestic,USR_0114
+BANK_TXN_0155,2026-07-14 22:34:57,18.85,Best Buy,Electronics,Apple Pay,UK,USR_0037
+BANK_TXN_0156,2026-07-15 05:44:30,205.01,CVS Pharmacy,Retail,Debit Card,CA,USR_0107
+BANK_TXN_0157,2026-07-15 09:24:14,2607.33,Costco,Supermarket,Google Pay,CA,USR_0803
+BANK_TXN_0158,2026-07-15 09:30:43,55.12,Starbucks,Dining,Google Pay,CA,USR_0451
+BANK_TXN_0159,2026-07-15 09:44:25,110.26,Walmart,Supermarket,Apple Pay,CA,USR_0285
+BANK_TXN_0160,2026-07-15 10:17:41,4.45,Starbucks,Dining,Debit Card,UK,USR_0346
+BANK_TXN_0161,2026-07-15 10:48:18,179.21,Starbucks,Dining,Apple Pay,US,USR_0208
+BANK_TXN_0162,2026-07-15 11:09:22,161.93,Nike Store,Retail,Credit Card,Domestic,USR_0420
+BANK_TXN_0163,2026-07-15 14:02:38,2808.78,Amazon,Retail,Debit Card,US,USR_0379
+BANK_TXN_0164,2026-07-15 14:14:01,21.02,Nike Store,Retail,Virtual Card,UK,USR_0766
+BANK_TXN_0165,2026-07-15 15:06:28,19.32,Walmart,Supermarket,Debit Card,US,USR_0688
+BANK_TXN_0166,2026-07-15 18:04:11,77.58,CVS Pharmacy,Retail,Debit Card,CA,USR_0671
+BANK_TXN_0167,2026-07-15 18:57:09,24.04,Uber,Travel & Flight,Credit Card,Domestic,USR_0387
+BANK_TXN_0168,2026-07-16 03:50:48,1008.86,Global Remit Express,Wire Transfer,Crypto,VPN,USR_BURST_ATTACK
+BANK_TXN_0169,2026-07-16 06:42:01,54.23,Steam Games,Online Gaming,Apple Pay,Domestic,USR_0588
+BANK_TXN_0170,2026-07-16 08:02:24,89.79,Costco,Supermarket,Apple Pay,US,USR_0899
+BANK_TXN_0171,2026-07-16 08:52:24,44.7,Apple Store,Electronics,Apple Pay,CA,USR_0829
+BANK_TXN_0172,2026-07-16 12:51:56,4.0,Delta Airlines,Travel & Flight,Apple Pay,Domestic,USR_0435
+BANK_TXN_0173,2026-07-16 14:11:11,101.99,CVS Pharmacy,Retail,Credit Card,Domestic,USR_0260
+BANK_TXN_0174,2026-07-16 16:33:17,28.63,Shell Gas,Gas Station,Apple Pay,UK,USR_0185
+BANK_TXN_0175,2026-07-16 16:56:35,215.23,Uber,Travel & Flight,Google Pay,UK,USR_0679
+BANK_TXN_0176,2026-07-16 18:17:25,20.8,Shell Gas,Gas Station,Apple Pay,Domestic,USR_0079
+BANK_TXN_0177,2026-07-16 20:37:27,113.27,Home Depot,Retail,Apple Pay,US,USR_0248
+BANK_TXN_0178,2026-07-16 21:46:02,7.15,Netflix,Subscription,Apple Pay,UK,USR_0568
+BANK_TXN_0179,2026-07-17 09:40:39,109.6,Apple Store,Electronics,Google Pay,US,USR_0712
+BANK_TXN_0180,2026-07-17 13:41:36,48.95,Best Buy,Electronics,Google Pay,UK,USR_0557
+BANK_TXN_0181,2026-07-17 13:46:44,78.69,Spotify,Subscription,Credit Card,UK,USR_0810
+BANK_TXN_0182,2026-07-17 14:45:53,45.22,Starbucks,Dining,Google Pay,US,USR_0077
+BANK_TXN_0183,2026-07-17 15:23:46,124.92,Delta Airlines,Travel & Flight,Apple Pay,CA,USR_0632
+BANK_TXN_0184,2026-07-17 16:00:23,35.75,DoorDash,Dining,Apple Pay,CA,USR_0358
+BANK_TXN_0185,2026-07-17 16:17:35,43.43,Uber,Travel & Flight,Google Pay,CA,USR_0685
+BANK_TXN_0186,2026-07-17 19:21:21,57.13,Netflix,Subscription,Credit Card,Domestic,USR_0280
+BANK_TXN_0187,2026-07-17 23:48:25,223.42,Best Buy,Electronics,Credit Card,US,USR_0118
+BANK_TXN_0188,2026-07-18 01:36:38,110.11,DoorDash,Dining,Google Pay,US,USR_0031
+BANK_TXN_0189,2026-07-18 02:45:16,169.74,Spotify,Subscription,Credit Card,Domestic,USR_0360
+BANK_TXN_0190,2026-07-18 04:54:09,35.47,Steam Games,Online Gaming,Debit Card,CA,USR_0449
+BANK_TXN_0191,2026-07-18 09:58:21,28.57,Whole Foods,Groceries,Credit Card,CA,USR_0112
+BANK_TXN_0192,2026-07-18 10:03:07,31.61,Delta Airlines,Travel & Flight,Credit Card,Domestic,USR_0314
+BANK_TXN_0193,2026-07-18 11:10:32,21.4,Uber,Travel & Flight,Debit Card,CA,USR_0152
+BANK_TXN_0194,2026-07-18 12:26:08,13.11,Best Buy,Electronics,Apple Pay,CA,USR_0541
+BANK_TXN_0195,2026-07-18 14:57:40,12.26,Netflix,Subscription,Apple Pay,CA,USR_0726
+BANK_TXN_0196,2026-07-18 15:28:16,55.88,Nike Store,Retail,Debit Card,US,USR_0313
+BANK_TXN_0197,2026-07-18 16:45:20,84.97,Best Buy,Electronics,Google Pay,CA,USR_0535
+BANK_TXN_0198,2026-07-18 17:45:58,30.09,Best Buy,Electronics,Google Pay,UK,USR_0590
+BANK_TXN_0199,2026-07-18 19:16:00,83.59,Nike Store,Retail,Debit Card,US,USR_0371
+BANK_TXN_0200,2026-07-19 05:45:17,6.93,Steam Games,Online Gaming,Google Pay,Domestic,USR_0521
+BANK_TXN_0201,2026-07-19 06:17:25,12.03,CVS Pharmacy,Retail,Credit Card,US,USR_0753
+BANK_TXN_0202,2026-07-19 08:13:43,9.27,Delta Airlines,Travel & Flight,Debit Card,Domestic,USR_0266
+BANK_TXN_0203,2026-07-19 08:29:33,30.83,Nike Store,Retail,Credit Card,US,USR_0380
+BANK_TXN_0204,2026-07-19 10:02:43,27.9,Uber,Travel & Flight,Google Pay,US,USR_0790
+BANK_TXN_0205,2026-07-19 10:49:10,14.27,Starbucks,Dining,Apple Pay,UK,USR_0833
+BANK_TXN_0206,2026-07-19 14:04:36,10.61,Delta Airlines,Travel & Flight,Apple Pay,US,USR_0338
+BANK_TXN_0207,2026-07-19 14:46:09,61.05,Starbucks,Dining,Google Pay,US,USR_0703
+BANK_TXN_0208,2026-07-19 15:16:25,30.78,DoorDash,Dining,Apple Pay,Domestic,USR_0110
+BANK_TXN_0209,2026-07-19 15:18:37,83.73,Nike Store,Retail,Apple Pay,Domestic,USR_0148
+BANK_TXN_0210,2026-07-19 15:22:18,73.65,Apple Store,Electronics,Credit Card,CA,USR_0204
+BANK_TXN_0211,2026-07-19 15:39:48,42.12,DoorDash,Dining,Apple Pay,CA,USR_0611
+BANK_TXN_0212,2026-07-19 16:01:48,95.46,Target,Retail,Apple Pay,Domestic,USR_0406
+BANK_TXN_0213,2026-07-19 16:49:05,72.63,DoorDash,Dining,Apple Pay,Domestic,USR_0375
+BANK_TXN_0214,2026-07-20 01:45:04,10.46,Shell Gas,Gas Station,Apple Pay,UK,USR_0732
+BANK_TXN_0215,2026-07-20 09:07:52,1.24,Spotify,Subscription,Credit Card,UK,USR_0523
+BANK_TXN_0216,2026-07-20 09:39:20,33.01,DoorDash,Dining,Google Pay,Domestic,USR_0640
+BANK_TXN_0217,2026-07-20 11:36:31,109.75,Amazon,Retail,Apple Pay,US,USR_0817
+BANK_TXN_0218,2026-07-20 13:13:04,29.66,Costco,Supermarket,Credit Card,US,USR_0634
+BANK_TXN_0219,2026-07-20 13:44:08,36.5,Best Buy,Electronics,Debit Card,CA,USR_0763
+BANK_TXN_0220,2026-07-20 13:51:12,34.99,Shell Gas,Gas Station,Apple Pay,Domestic,USR_0801
+BANK_TXN_0221,2026-07-20 14:15:49,103.1,Delta Airlines,Travel & Flight,Google Pay,US,USR_0478
+BANK_TXN_0222,2026-07-20 15:29:40,11.32,Spotify,Subscription,Google Pay,Domestic,USR_0668
+BANK_TXN_0223,2026-07-20 17:27:16,17.66,Spotify,Subscription,Google Pay,Domestic,USR_0489
+BANK_TXN_0224,2026-07-20 17:56:43,34.97,Target,Retail,Credit Card,US,USR_0735
+BANK_TXN_0225,2026-07-20 19:23:07,75.99,Steam Games,Online Gaming,Credit Card,UK,USR_0421
+BANK_TXN_0226,2026-07-21 04:39:45,1785.06,Luxury Timepieces Direct,Jewelry,Wire Transfer,Anonymous Proxy,USR_0257
+BANK_TXN_0227,2026-07-21 06:00:51,4.26,Walmart,Supermarket,Debit Card,US,USR_0067
+BANK_TXN_0228,2026-07-21 06:32:41,87.72,Apple Store,Electronics,Virtual Card,CA,USR_0230
+BANK_TXN_0229,2026-07-21 09:10:11,105.21,Best Buy,Electronics,Google Pay,CA,USR_0803
+BANK_TXN_0230,2026-07-21 09:28:17,33.62,Amazon,Retail,Credit Card,US,USR_0036
+BANK_TXN_0231,2026-07-21 10:13:34,62.51,Home Depot,Retail,Google Pay,UK,USR_0823
+BANK_TXN_0232,2026-07-21 10:13:37,23.85,Netflix,Subscription,Debit Card,UK,USR_0243
+BANK_TXN_0233,2026-07-21 12:01:50,1595.06,DoorDash,Dining,Credit Card,CA,USR_0525
+BANK_TXN_0234,2026-07-21 14:52:48,27.37,Uber,Travel & Flight,Google Pay,US,USR_0789
+BANK_TXN_0235,2026-07-21 14:55:20,102.46,Costco,Supermarket,Apple Pay,UK,USR_0742
+BANK_TXN_0236,2026-07-21 15:15:57,14.97,Home Depot,Retail,Debit Card,UK,USR_0505
+BANK_TXN_0237,2026-07-21 15:26:41,120.86,CVS Pharmacy,Retail,Apple Pay,US,USR_0628
+BANK_TXN_0238,2026-07-21 19:22:55,29.84,Delta Airlines,Travel & Flight,Google Pay,CA,USR_0701
+BANK_TXN_0239,2026-07-21 21:36:00,25.67,Apple Store,Electronics,Apple Pay,CA,USR_0286
+BANK_TXN_0240,2026-07-22 05:16:35,1537.95,Amazon,Retail,Debit Card,US,USR_0757
+BANK_TXN_0241,2026-07-22 06:23:14,61.95,Apple Store,Electronics,Credit Card,High-Risk Intl,USR_0846
+BANK_TXN_0242,2026-07-22 09:20:14,20.45,Spotify,Subscription,Google Pay,US,USR_0073
+BANK_TXN_0243,2026-07-22 10:00:20,74.46,Uber,Travel & Flight,Credit Card,CA,USR_0810
+BANK_TXN_0244,2026-07-22 13:32:57,49.64,Steam Games,Online Gaming,Credit Card,UK,USR_0316
+BANK_TXN_0245,2026-07-22 14:30:14,415.14,Uber,Travel & Flight,Google Pay,CA,USR_0667
+BANK_TXN_0246,2026-07-22 16:43:19,34.27,Uber,Travel & Flight,Apple Pay,UK,USR_0131
+BANK_TXN_0247,2026-07-22 16:47:35,10.66,Whole Foods,Groceries,Google Pay,Domestic,USR_0793
+BANK_TXN_0248,2026-07-22 17:10:28,20.52,Whole Foods,Groceries,Apple Pay,Domestic,USR_0200
+BANK_TXN_0249,2026-07-22 17:42:14,13.42,Target,Retail,Credit Card,CA,USR_0073
+BANK_TXN_0250,2026-07-22 19:46:20,113.56,Costco,Supermarket,Apple Pay,Domestic,USR_0142
+BANK_TXN_0251,2026-07-22 20:23:22,181.06,Apple Store,Electronics,Google Pay,US,USR_0431
+BANK_TXN_0252,2026-07-23 09:47:40,97.65,Best Buy,Electronics,Debit Card,US,USR_0043
+BANK_TXN_0253,2026-07-23 12:23:55,47.29,Target,Retail,Google Pay,US,USR_0357
+BANK_TXN_0254,2026-07-23 13:42:10,5.8,Spotify,Subscription,Apple Pay,US,USR_0450
+BANK_TXN_0255,2026-07-23 16:28:59,91.88,Starbucks,Dining,Credit Card,Domestic,USR_0561
+BANK_TXN_0256,2026-07-23 18:59:50,20.51,Delta Airlines,Travel & Flight,Debit Card,Domestic,USR_0584
+BANK_TXN_0257,2026-07-23 19:42:40,58.55,Nike Store,Retail,Apple Pay,US,USR_0162
+BANK_TXN_0258,2026-07-23 20:01:07,272.16,Starbucks,Dining,Apple Pay,Domestic,USR_0462
+BANK_TXN_0259,2026-07-23 23:00:58,37.52,Shell Gas,Gas Station,Google Pay,Domestic,USR_0392
+BANK_TXN_0260,2026-07-24 07:58:01,16.27,Costco,Supermarket,Debit Card,UK,USR_0364
+BANK_TXN_0261,2026-07-24 10:18:01,8.14,Shell Gas,Gas Station,Apple Pay,US,USR_0312
+BANK_TXN_0262,2026-07-24 13:20:09,84.0,Netflix,Subscription,Credit Card,Domestic,USR_0493
+BANK_TXN_0263,2026-07-24 13:25:52,23.87,Walmart,Supermarket,Google Pay,US,USR_0197
+BANK_TXN_0264,2026-07-24 13:51:05,59.58,Nike Store,Retail,Debit Card,UK,USR_0655
+BANK_TXN_0265,2026-07-24 13:58:54,247.0,Shell Gas,Gas Station,Credit Card,VPN,USR_0101
+BANK_TXN_0266,2026-07-24 14:16:52,29.68,Uber,Travel & Flight,Debit Card,CA,USR_0382
+BANK_TXN_0267,2026-07-24 14:26:32,12.22,Apple Store,Electronics,Apple Pay,UK,USR_0899
+BANK_TXN_0268,2026-07-24 15:31:16,14.73,Netflix,Subscription,Debit Card,UK,USR_0194
+BANK_TXN_0269,2026-07-24 15:56:04,24.26,DoorDash,Dining,Apple Pay,CA,USR_0815
+BANK_TXN_0270,2026-07-24 18:16:38,10.49,Nike Store,Retail,Google Pay,CA,USR_0717
+BANK_TXN_0271,2026-07-24 18:26:20,210.52,CVS Pharmacy,Retail,Apple Pay,Domestic,USR_0866
+BANK_TXN_0272,2026-07-24 20:18:02,55.7,Whole Foods,Groceries,Google Pay,UK,USR_0153
+BANK_TXN_0273,2026-07-24 21:43:56,79.95,Shell Gas,Gas Station,Debit Card,CA,USR_0064
+BANK_TXN_0274,2026-07-24 23:15:31,53.58,Delta Airlines,Travel & Flight,Debit Card,CA,USR_0243
+BANK_TXN_0275,2026-07-25 06:56:21,34.83,Best Buy,Electronics,Debit Card,UK,USR_0394
+BANK_TXN_0276,2026-07-25 09:37:01,16.97,Delta Airlines,Travel & Flight,Credit Card,UK,USR_0456
+BANK_TXN_0277,2026-07-25 09:50:02,33.51,Nike Store,Retail,Credit Card,Domestic,USR_0771
+BANK_TXN_0278,2026-07-25 11:03:08,32.29,Nike Store,Retail,Google Pay,UK,USR_0258
+BANK_TXN_0279,2026-07-25 14:22:15,28.94,Best Buy,Electronics,Debit Card,CA,USR_0050
+BANK_TXN_0280,2026-07-25 14:47:50,86.91,Delta Airlines,Travel & Flight,Google Pay,UK,USR_0513
+BANK_TXN_0281,2026-07-25 15:17:34,44.95,Target,Retail,Apple Pay,Domestic,USR_0554
+BANK_TXN_0282,2026-07-25 16:31:03,59.57,Walmart,Supermarket,Credit Card,Domestic,USR_0859
+BANK_TXN_0283,2026-07-25 19:49:18,34.22,CVS Pharmacy,Retail,Google Pay,CA,USR_0229
+BANK_TXN_0284,2026-07-25 20:48:05,103.33,CVS Pharmacy,Retail,Credit Card,UK,USR_0685
+BANK_TXN_0285,2026-07-25 21:54:09,10.94,Netflix,Subscription,Debit Card,Domestic,USR_0871
+BANK_TXN_0286,2026-07-25 21:55:42,65.68,Best Buy,Electronics,Apple Pay,CA,USR_0748
+BANK_TXN_0287,2026-07-26 01:23:14,25.53,Costco,Supermarket,Apple Pay,US,USR_0005
+BANK_TXN_0288,2026-07-26 09:25:14,16.2,Best Buy,Electronics,Credit Card,US,USR_0266
+BANK_TXN_0289,2026-07-26 10:10:06,89.08,CVS Pharmacy,Retail,Debit Card,CA,USR_0215
+BANK_TXN_0290,2026-07-26 10:49:43,113.44,CVS Pharmacy,Retail,Apple Pay,US,USR_0111
+BANK_TXN_0291,2026-07-26 11:59:45,91.77,Netflix,Subscription,Google Pay,UK,USR_0675
+BANK_TXN_0292,2026-07-26 12:14:28,151.98,Steam Games,Online Gaming,Google Pay,CA,USR_0258
+BANK_TXN_0293,2026-07-26 12:26:27,14.73,Starbucks,Dining,Credit Card,UK,USR_0023
+BANK_TXN_0294,2026-07-26 12:59:53,22.23,Whole Foods,Groceries,Google Pay,Domestic,USR_0713
+BANK_TXN_0295,2026-07-26 13:34:09,68.51,Apple Store,Electronics,Google Pay,CA,USR_0888
+BANK_TXN_0296,2026-07-26 14:19:02,82.74,Shell Gas,Gas Station,Apple Pay,CA,USR_0863
+BANK_TXN_0297,2026-07-26 14:31:22,34.22,Best Buy,Electronics,Apple Pay,Domestic,USR_0249
+BANK_TXN_0298,2026-07-26 14:53:00,92.2,Apple Store,Electronics,Debit Card,US,USR_0571
+BANK_TXN_0299,2026-07-26 15:58:43,118.28,Delta Airlines,Travel & Flight,Google Pay,Cross-Border,USR_0279
+BANK_TXN_0300,2026-07-26 16:15:16,54.91,Shell Gas,Gas Station,Google Pay,US,USR_0239
+BANK_TXN_0301,2026-07-26 17:00:26,73.45,Starbucks,Dining,Prepaid Card,US,USR_0683
+BANK_TXN_0302,2026-07-26 17:01:06,19.44,Shell Gas,Gas Station,Apple Pay,Domestic,USR_0751
+BANK_TXN_0303,2026-07-26 18:18:13,36.79,CVS Pharmacy,Retail,Debit Card,UK,USR_0727
+BANK_TXN_0304,2026-07-26 18:35:24,20.36,Best Buy,Electronics,Credit Card,Domestic,USR_0573
+BANK_TXN_0305,2026-07-26 18:40:44,2919.72,Amazon,Retail,Debit Card,UK,USR_0368
+BANK_TXN_0306,2026-07-26 19:23:01,56.09,Uber,Travel & Flight,Apple Pay,US,USR_0769
+BANK_TXN_0307,2026-07-26 20:29:47,9.84,Best Buy,Electronics,Apple Pay,UK,USR_0381
+BANK_TXN_0308,2026-07-26 23:18:16,319.69,DoorDash,Dining,Apple Pay,Domestic,USR_0162
+BANK_TXN_0309,2026-07-27 05:14:51,1912.78,Apex Electronics HK,Electronics,Crypto,Anonymous Proxy,USR_0721
+BANK_TXN_0310,2026-07-27 06:16:07,67.66,CVS Pharmacy,Retail,Apple Pay,UK,USR_0056
+BANK_TXN_0311,2026-07-27 14:36:24,27.0,Amazon,Retail,Debit Card,US,USR_0591
+BANK_TXN_0312,2026-07-27 17:34:15,26.28,Uber,Travel & Flight,Apple Pay,Domestic,USR_0517
+BANK_TXN_0313,2026-07-27 23:31:22,17.35,CVS Pharmacy,Retail,Google Pay,Domestic,USR_0056
+BANK_TXN_0314,2026-07-28 05:18:34,13.1,Amazon,Retail,Apple Pay,UK,USR_0733
+BANK_TXN_0315,2026-07-28 10:12:46,284.31,Home Depot,Retail,Apple Pay,CA,USR_0740
+BANK_TXN_0316,2026-07-28 10:24:43,4.94,CVS Pharmacy,Retail,Debit Card,US,USR_0209
+BANK_TXN_0317,2026-07-28 11:13:06,80.1,Netflix,Subscription,Apple Pay,US,USR_0200
+BANK_TXN_0318,2026-07-28 12:46:29,13.26,Spotify,Subscription,Debit Card,UK,USR_0275
+BANK_TXN_0319,2026-07-28 12:46:51,60.43,Steam Games,Online Gaming,Debit Card,Domestic,USR_0163
+BANK_TXN_0320,2026-07-28 13:43:10,3.16,Home Depot,Retail,Apple Pay,UK,USR_0660
+BANK_TXN_0321,2026-07-28 15:52:15,25.43,Netflix,Subscription,Google Pay,US,USR_0501
+BANK_TXN_0322,2026-07-28 17:22:47,46.49,Amazon,Retail,Apple Pay,CA,USR_0610
+BANK_TXN_0323,2026-07-28 17:38:24,49.45,Netflix,Subscription,Apple Pay,UK,USR_0447
+BANK_TXN_0324,2026-07-28 17:51:45,42.77,Uber,Travel & Flight,Apple Pay,UK,USR_0443
+BANK_TXN_0325,2026-07-28 22:55:53,95.87,Whole Foods,Groceries,Credit Card,UK,USR_0021
+BANK_TXN_0326,2026-07-29 08:07:12,52.41,Nike Store,Retail,Debit Card,High-Risk Intl,USR_0277
+BANK_TXN_0327,2026-07-29 10:58:47,48.76,Whole Foods,Groceries,Prepaid Card,UK,USR_0413
+BANK_TXN_0328,2026-07-29 11:09:08,111.52,Target,Retail,Google Pay,CA,USR_0553
+BANK_TXN_0329,2026-07-29 11:40:38,85.24,Uber,Travel & Flight,Apple Pay,UK,USR_0563
+BANK_TXN_0330,2026-07-29 12:40:53,93.51,Spotify,Subscription,Google Pay,UK,USR_0197
+BANK_TXN_0331,2026-07-29 13:59:24,43.02,Apple Store,Electronics,Debit Card,UK,USR_0255
+BANK_TXN_0332,2026-07-29 15:31:20,65.1,Amazon,Retail,Apple Pay,CA,USR_0258
+BANK_TXN_0333,2026-07-29 16:58:45,81.1,Amazon,Retail,Debit Card,Domestic,USR_0554
+BANK_TXN_0334,2026-07-29 17:31:51,53.18,Whole Foods,Groceries,Debit Card,UK,USR_0246
+BANK_TXN_0335,2026-07-29 18:30:35,175.28,Uber,Travel & Flight,Debit Card,UK,USR_0025
+BANK_TXN_0336,2026-07-29 19:04:58,22.9,CVS Pharmacy,Retail,Google Pay,UK,USR_0840
+BANK_TXN_0337,2026-07-30 02:59:16,28.17,CVS Pharmacy,Retail,Virtual Card,Domestic,USR_0695
+BANK_TXN_0338,2026-07-30 08:41:24,13.29,Uber,Travel & Flight,Google Pay,UK,USR_0549
+BANK_TXN_0339,2026-07-30 10:42:15,39.23,DoorDash,Dining,Google Pay,UK,USR_0867
+BANK_TXN_0340,2026-07-30 11:04:05,13.0,Starbucks,Dining,Google Pay,UK,USR_0482
+BANK_TXN_0341,2026-07-30 11:24:12,47.74,Costco,Supermarket,Debit Card,Domestic,USR_0416
+BANK_TXN_0342,2026-07-30 11:56:36,166.15,Target,Retail,Apple Pay,US,USR_0135
+BANK_TXN_0343,2026-07-30 13:33:14,23.61,Walmart,Supermarket,Google Pay,Domestic,USR_0425
+BANK_TXN_0344,2026-07-30 16:00:22,40.32,Nike Store,Retail,Prepaid Card,US,USR_0417
+BANK_TXN_0345,2026-07-30 16:18:09,156.56,Spotify,Subscription,Google Pay,US,USR_0578
+BANK_TXN_0346,2026-07-30 17:10:25,108.4,DoorDash,Dining,Apple Pay,Domestic,USR_0353
+BANK_TXN_0347,2026-07-30 18:00:52,5.29,Target,Retail,Google Pay,Domestic,USR_0120
+BANK_TXN_0348,2026-07-30 19:27:56,39.29,DoorDash,Dining,Google Pay,CA,USR_0859
+BANK_TXN_0349,2026-07-30 20:00:03,36.94,Amazon,Retail,Debit Card,CA,USR_0233
+BANK_TXN_0350,2026-07-31 01:46:38,28.57,DoorDash,Dining,Credit Card,Domestic,USR_0285
+BANK_TXN_0351,2026-07-31 07:54:03,12.62,Target,Retail,Apple Pay,US,USR_0674
+BANK_TXN_0352,2026-07-31 08:15:18,111.98,Nike Store,Retail,Credit Card,US,USR_0856
+BANK_TXN_0353,2026-07-31 08:53:38,21.04,Netflix,Subscription,Google Pay,CA,USR_0276
+BANK_TXN_0354,2026-07-31 09:35:57,41.02,Steam Games,Online Gaming,Google Pay,CA,USR_0259
+BANK_TXN_0355,2026-07-31 15:04:20,48.61,Steam Games,Online Gaming,Google Pay,CA,USR_0701
+BANK_TXN_0356,2026-07-31 15:13:13,22.91,Best Buy,Electronics,Google Pay,Domestic,USR_0850
+BANK_TXN_0357,2026-07-31 15:34:29,70.27,Target,Retail,Bank Transfer,US,USR_0068
+BANK_TXN_0358,2026-07-31 15:42:56,39.58,Whole Foods,Groceries,Apple Pay,US,USR_0849
+BANK_TXN_0359,2026-07-31 16:29:50,4.0,Whole Foods,Groceries,Google Pay,US,USR_0671
+BANK_TXN_0360,2026-07-31 17:15:10,121.13,Target,Retail,Credit Card,UK,USR_0435
+BANK_TXN_0361,2026-07-31 17:49:40,62.15,Best Buy,Electronics,Credit Card,US,USR_0208
+BANK_TXN_0362,2026-07-31 17:54:24,8.79,Spotify,Subscription,Credit Card,CA,USR_0898
+BANK_TXN_0363,2026-07-31 17:56:48,2996.78,Target,Retail,Apple Pay,UK,USR_0635
+BANK_TXN_0364,2026-07-31 18:27:34,40.86,Steam Games,Online Gaming,Debit Card,US,USR_0374
+BANK_TXN_0365,2026-07-31 23:35:01,26.68,Spotify,Subscription,Debit Card,CA,USR_0658
+BANK_TXN_0366,2026-08-01 01:34:55,1033.2,Grand Royale Casino,Gambling,Crypto,Panama,USR_0365
+BANK_TXN_0367,2026-08-01 09:55:02,46.9,Starbucks,Dining,Google Pay,CA,USR_0052
+BANK_TXN_0368,2026-08-01 10:28:16,236.46,CVS Pharmacy,Retail,Google Pay,UK,USR_0546
+BANK_TXN_0369,2026-08-01 11:35:50,56.65,Nike Store,Retail,Google Pay,Domestic,USR_0341
+BANK_TXN_0370,2026-08-01 14:56:58,4.41,Uber,Travel & Flight,Google Pay,US,USR_0334
+BANK_TXN_0371,2026-08-01 15:05:34,48.45,Apple Store,Electronics,Credit Card,UK,USR_0477
+BANK_TXN_0372,2026-08-01 17:12:34,3.3,Netflix,Subscription,Apple Pay,Domestic,USR_0720
+BANK_TXN_0373,2026-08-01 19:39:19,87.58,Whole Foods,Groceries,Google Pay,UK,USR_0851
+BANK_TXN_0374,2026-08-02 12:31:30,8.24,Target,Retail,Debit Card,Domestic,USR_0597
+BANK_TXN_0375,2026-08-02 12:58:43,46.44,Whole Foods,Groceries,Apple Pay,US,USR_0731
+BANK_TXN_0376,2026-08-02 14:41:10,48.78,Apple Store,Electronics,Debit Card,CA,USR_0646
+BANK_TXN_0377,2026-08-02 16:22:38,87.28,Target,Retail,Debit Card,UK,USR_0068
+BANK_TXN_0378,2026-08-02 18:07:00,120.13,Netflix,Subscription,Apple Pay,Domestic,USR_0759
+BANK_TXN_0379,2026-08-03 10:27:45,7.56,Apple Store,Electronics,Google Pay,CA,USR_0156
+BANK_TXN_0380,2026-08-03 11:19:53,86.44,Best Buy,Electronics,Debit Card,Domestic,USR_0647
+BANK_TXN_0381,2026-08-03 12:15:55,36.48,Apple Store,Electronics,Debit Card,CA,USR_0777
+BANK_TXN_0382,2026-08-03 16:47:12,1579.7,Home Depot,Retail,Google Pay,US,USR_0642
+BANK_TXN_0383,2026-08-03 17:42:24,23.96,DoorDash,Dining,Debit Card,CA,USR_0328
+BANK_TXN_0384,2026-08-03 19:51:15,58.72,Home Depot,Retail,Debit Card,UK,USR_0093
+BANK_TXN_0385,2026-08-04 02:51:04,20.26,Amazon,Retail,Apple Pay,UK,USR_0331
+BANK_TXN_0386,2026-08-04 06:38:16,3694.31,Luxury Timepieces Direct,Jewelry,Virtual Card,Offshore,USR_0192
+BANK_TXN_0387,2026-08-04 09:28:25,37.22,DoorDash,Dining,Google Pay,High-Risk Intl,USR_0411
+BANK_TXN_0388,2026-08-04 12:10:27,22.53,Best Buy,Electronics,Apple Pay,US,USR_0736
+BANK_TXN_0389,2026-08-04 12:52:42,4.0,Steam Games,Online Gaming,Debit Card,CA,USR_0341
+BANK_TXN_0390,2026-08-04 13:16:16,106.96,Netflix,Subscription,Apple Pay,CA,USR_0747
+BANK_TXN_0391,2026-08-04 14:11:25,131.17,Best Buy,Electronics,Apple Pay,US,USR_0622
+BANK_TXN_0392,2026-08-04 14:13:15,31.18,Nike Store,Retail,Google Pay,UK,USR_0107
+BANK_TXN_0393,2026-08-04 15:21:50,33.45,Target,Retail,Apple Pay,Domestic,USR_0054
+BANK_TXN_0394,2026-08-04 17:52:53,271.27,Starbucks,Dining,Google Pay,US,USR_0865
+BANK_TXN_0395,2026-08-05 06:49:27,35.38,Shell Gas,Gas Station,Apple Pay,UK,USR_0572
+BANK_TXN_0396,2026-08-05 06:54:13,43.95,Walmart,Supermarket,Google Pay,CA,USR_0783
+BANK_TXN_0397,2026-08-05 07:33:23,4.1,Netflix,Subscription,Prepaid Card,VPN,USR_0001
+BANK_TXN_0398,2026-08-05 13:28:58,123.41,Uber,Travel & Flight,Debit Card,CA,USR_0073
+BANK_TXN_0399,2026-08-05 15:19:50,286.51,Nike Store,Retail,Apple Pay,UK,USR_0669
+BANK_TXN_0400,2026-08-05 17:59:11,45.11,Target,Retail,Apple Pay,Domestic,USR_0111
+BANK_TXN_0401,2026-08-05 19:29:12,238.47,Uber,Travel & Flight,Credit Card,US,USR_0160
+BANK_TXN_0402,2026-08-06 05:46:34,2.74,Target,Retail,Prepaid Card,VPN,USR_0133
+BANK_TXN_0403,2026-08-06 09:50:32,26.15,Starbucks,Dining,Credit Card,CA,USR_0046
+BANK_TXN_0404,2026-08-06 11:35:32,261.49,Home Depot,Retail,Credit Card,CA,USR_0150
+BANK_TXN_0405,2026-08-06 11:52:57,16.23,Spotify,Subscription,Virtual Card,UK,USR_0118
+BANK_TXN_0406,2026-08-06 12:05:29,633.21,Apple Store,Electronics,Credit Card,US,USR_0717
+BANK_TXN_0407,2026-08-06 13:47:10,115.99,Steam Games,Online Gaming,Debit Card,Domestic,USR_0616
+BANK_TXN_0408,2026-08-06 14:23:53,49.52,Home Depot,Retail,Debit Card,UK,USR_0535
+BANK_TXN_0409,2026-08-06 15:00:11,14.79,Shell Gas,Gas Station,Debit Card,Domestic,USR_0218
+BANK_TXN_0410,2026-08-06 15:50:35,51.36,Spotify,Subscription,Debit Card,Domestic,USR_0085
+BANK_TXN_0411,2026-08-06 16:23:44,23.48,Home Depot,Retail,Debit Card,US,USR_0285
+BANK_TXN_0412,2026-08-06 18:10:24,313.61,Amazon,Retail,Apple Pay,Cross-Border,USR_0820
+BANK_TXN_0413,2026-08-06 19:33:57,59.21,Apple Store,Electronics,Debit Card,UK,USR_0019
+BANK_TXN_0414,2026-08-06 23:05:27,93.14,Walmart,Supermarket,Apple Pay,Domestic,USR_0626
+BANK_TXN_0415,2026-08-07 08:12:23,82.63,CVS Pharmacy,Retail,Debit Card,US,USR_0385
+BANK_TXN_0416,2026-08-07 09:59:47,68.96,Apple Store,Electronics,Apple Pay,US,USR_0332
+BANK_TXN_0417,2026-08-07 10:23:46,1.78,CVS Pharmacy,Retail,Credit Card,US,USR_0810
+BANK_TXN_0418,2026-08-07 11:03:46,25.46,Uber,Travel & Flight,Credit Card,UK,USR_0619
+BANK_TXN_0419,2026-08-07 12:25:44,239.64,Amazon,Retail,Debit Card,UK,USR_0118
+BANK_TXN_0420,2026-08-07 14:11:13,54.24,Shell Gas,Gas Station,Apple Pay,Domestic,USR_0637
+BANK_TXN_0421,2026-08-07 16:07:00,36.1,Home Depot,Retail,Debit Card,US,USR_0697
+BANK_TXN_0422,2026-08-07 16:24:18,77.98,Apple Store,Electronics,Google Pay,Cross-Border,USR_0403
+BANK_TXN_0423,2026-08-07 17:29:11,71.85,Costco,Supermarket,Google Pay,UK,USR_0406
+BANK_TXN_0424,2026-08-07 22:46:07,46.59,CVS Pharmacy,Retail,Credit Card,UK,USR_0758
+BANK_TXN_0425,2026-08-08 05:24:21,117.38,Apple Store,Electronics,Apple Pay,US,USR_0289
+BANK_TXN_0426,2026-08-08 08:29:43,3.32,Uber,Travel & Flight,Apple Pay,CA,USR_0441
+BANK_TXN_0427,2026-08-08 09:42:38,71.35,Walmart,Supermarket,Credit Card,US,USR_0246
+BANK_TXN_0428,2026-08-08 10:18:13,155.08,Uber,Travel & Flight,Debit Card,US,USR_0108
+BANK_TXN_0429,2026-08-08 11:01:42,54.7,Spotify,Subscription,Apple Pay,US,USR_0261
+BANK_TXN_0430,2026-08-08 11:33:27,3.66,Home Depot,Retail,Google Pay,Domestic,USR_0257
+BANK_TXN_0431,2026-08-08 14:37:06,51.33,Walmart,Supermarket,Credit Card,Domestic,USR_0369
+BANK_TXN_0432,2026-08-08 15:14:26,292.12,Spotify,Subscription,Prepaid Card,Domestic,USR_0543
+BANK_TXN_0433,2026-08-08 16:46:59,30.22,Uber,Travel & Flight,Apple Pay,Domestic,USR_0634
+BANK_TXN_0434,2026-08-09 00:05:19,14.89,DoorDash,Dining,Google Pay,UK,USR_0071
+BANK_TXN_0435,2026-08-09 05:38:45,6.98,Netflix,Subscription,Apple Pay,US,USR_0566
+BANK_TXN_0436,2026-08-09 10:55:43,78.49,Starbucks,Dining,Credit Card,Domestic,USR_0464
+BANK_TXN_0437,2026-08-09 13:47:06,293.71,Best Buy,Electronics,Credit Card,Domestic,USR_0358
+BANK_TXN_0438,2026-08-09 13:50:31,16.47,Netflix,Subscription,Apple Pay,US,USR_0089
+BANK_TXN_0439,2026-08-09 14:30:46,28.92,Target,Retail,Apple Pay,CA,USR_0791
+BANK_TXN_0440,2026-08-09 20:50:08,7.39,Target,Retail,Google Pay,Domestic,USR_0790
+BANK_TXN_0441,2026-08-10 04:02:18,69.16,Shell Gas,Gas Station,Google Pay,Domestic,USR_0184
+BANK_TXN_0442,2026-08-10 08:57:41,57.89,Nike Store,Retail,Credit Card,UK,USR_0790
+BANK_TXN_0443,2026-08-10 09:25:32,45.59,Apple Store,Electronics,Credit Card,CA,USR_0385
+BANK_TXN_0444,2026-08-10 11:39:46,566.17,Costco,Supermarket,Google Pay,UK,USR_0215
+BANK_TXN_0445,2026-08-10 12:33:39,57.03,Apple Store,Electronics,Credit Card,US,USR_0342
+BANK_TXN_0446,2026-08-10 13:59:47,232.92,Amazon,Retail,Credit Card,VPN,USR_0705
+BANK_TXN_0447,2026-08-10 14:25:22,41.95,Apple Store,Electronics,Debit Card,CA,USR_0491
+BANK_TXN_0448,2026-08-10 15:28:26,49.52,Delta Airlines,Travel & Flight,Google Pay,CA,USR_0715
+BANK_TXN_0449,2026-08-10 15:49:20,31.33,Spotify,Subscription,Google Pay,US,USR_0264
+BANK_TXN_0450,2026-08-10 17:57:21,4.38,Spotify,Subscription,Credit Card,US,USR_0860
+BANK_TXN_0451,2026-08-10 18:50:13,140.96,Best Buy,Electronics,Apple Pay,Domestic,USR_0020
+BANK_TXN_0452,2026-08-10 21:01:23,9.57,CVS Pharmacy,Retail,Google Pay,UK,USR_0575
+BANK_TXN_0453,2026-08-10 21:11:43,3.4,Amazon,Retail,Prepaid Card,VPN,USR_0315
+BANK_TXN_0454,2026-08-10 21:48:01,31.01,Apple Store,Electronics,Google Pay,UK,USR_0786
+BANK_TXN_0455,2026-08-11 01:09:08,566.76,Digital Gift Cards Direct,Gift Cards,Wire Transfer,Anonymous Proxy,USR_BURST_ATTACK
+BANK_TXN_0456,2026-08-11 06:46:44,98.85,Starbucks,Dining,Google Pay,Domestic,USR_0691
+BANK_TXN_0457,2026-08-11 09:39:10,65.0,Costco,Supermarket,Google Pay,CA,USR_0474
+BANK_TXN_0458,2026-08-11 13:34:31,85.79,Amazon,Retail,Google Pay,CA,USR_0057
+BANK_TXN_0459,2026-08-11 14:07:00,4.35,Whole Foods,Groceries,Apple Pay,UK,USR_0033
+BANK_TXN_0460,2026-08-11 14:39:38,12.6,Starbucks,Dining,Debit Card,CA,USR_0398
+BANK_TXN_0461,2026-08-11 16:16:45,57.11,Best Buy,Electronics,Google Pay,CA,USR_0355
+BANK_TXN_0462,2026-08-11 16:32:22,32.07,Amazon,Retail,Debit Card,Domestic,USR_0865
+BANK_TXN_0463,2026-08-11 20:21:33,26.67,DoorDash,Dining,Google Pay,UK,USR_0757
+BANK_TXN_0464,2026-08-11 22:51:09,65.39,Steam Games,Online Gaming,Google Pay,US,USR_0444
+BANK_TXN_0465,2026-08-11 22:55:56,66.01,Whole Foods,Groceries,Debit Card,CA,USR_0563
+BANK_TXN_0466,2026-08-12 05:09:16,54.23,Home Depot,Retail,Apple Pay,US,USR_0878
+BANK_TXN_0467,2026-08-12 08:24:47,14.04,Uber,Travel & Flight,Debit Card,UK,USR_0785
+BANK_TXN_0468,2026-08-12 11:06:29,23.58,Starbucks,Dining,Credit Card,Domestic,USR_0762
+BANK_TXN_0469,2026-08-12 11:31:41,38.02,Best Buy,Electronics,Apple Pay,CA,USR_0845
+BANK_TXN_0470,2026-08-12 12:07:57,35.75,DoorDash,Dining,Credit Card,CA,USR_0404
+BANK_TXN_0471,2026-08-12 13:44:00,46.49,CVS Pharmacy,Retail,Debit Card,US,USR_0320
+BANK_TXN_0472,2026-08-12 14:05:05,100.84,Uber,Travel & Flight,Credit Card,UK,USR_0361
+BANK_TXN_0473,2026-08-12 14:34:09,2.11,Apple Store,Electronics,Debit Card,Domestic,USR_0802
+BANK_TXN_0474,2026-08-12 15:15:30,41.26,Delta Airlines,Travel & Flight,Google Pay,US,USR_0712
+BANK_TXN_0475,2026-08-12 15:34:36,55.21,Uber,Travel & Flight,Credit Card,UK,USR_0154
+BANK_TXN_0476,2026-08-12 17:47:59,19.34,Spotify,Subscription,Credit Card,CA,USR_0823
+BANK_TXN_0477,2026-08-12 19:10:23,112.93,Shell Gas,Gas Station,Credit Card,UK,USR_0753
+BANK_TXN_0478,2026-08-12 20:46:06,34.27,Whole Foods,Groceries,Credit Card,US,USR_0190
+BANK_TXN_0479,2026-08-13 07:44:57,93.67,Best Buy,Electronics,Debit Card,US,USR_0143
+BANK_TXN_0480,2026-08-13 09:42:32,24.86,Shell Gas,Gas Station,Credit Card,Domestic,USR_0873
+BANK_TXN_0481,2026-08-13 11:06:53,32.94,Uber,Travel & Flight,Credit Card,CA,USR_0540
+BANK_TXN_0482,2026-08-13 11:43:17,45.43,Apple Store,Electronics,Debit Card,UK,USR_0409
+BANK_TXN_0483,2026-08-13 12:08:17,22.52,Best Buy,Electronics,Credit Card,UK,USR_0276
+BANK_TXN_0484,2026-08-13 12:26:04,39.26,Costco,Supermarket,Debit Card,Domestic,USR_0161
+BANK_TXN_0485,2026-08-13 14:33:09,49.56,Whole Foods,Groceries,Credit Card,CA,USR_0387
+BANK_TXN_0486,2026-08-13 16:02:16,111.82,Home Depot,Retail,Credit Card,CA,USR_0156
+BANK_TXN_0487,2026-08-13 16:46:05,29.69,Starbucks,Dining,Credit Card,CA,USR_0867
+BANK_TXN_0488,2026-08-13 22:27:21,126.71,Walmart,Supermarket,Debit Card,US,USR_0864
+BANK_TXN_0489,2026-08-13 23:19:04,44.19,Starbucks,Dining,Credit Card,CA,USR_0171
+BANK_TXN_0490,2026-08-14 05:05:57,108.51,Uber,Travel & Flight,Apple Pay,UK,USR_0892
+BANK_TXN_0491,2026-08-14 06:06:43,8.78,Costco,Supermarket,Debit Card,UK,USR_0569
+BANK_TXN_0492,2026-08-14 10:20:21,58.64,Apple Store,Electronics,Apple Pay,EU,USR_0554
+BANK_TXN_0493,2026-08-14 11:49:39,117.22,Netflix,Subscription,Google Pay,CA,USR_0779
+BANK_TXN_0494,2026-08-14 13:59:04,84.1,Spotify,Subscription,Credit Card,US,USR_0286
+BANK_TXN_0495,2026-08-14 14:18:45,52.08,Whole Foods,Groceries,Apple Pay,UK,USR_0721
+BANK_TXN_0496,2026-08-14 14:37:44,85.11,Whole Foods,Groceries,Google Pay,UK,USR_0302
+BANK_TXN_0497,2026-08-14 15:57:22,42.97,Apple Store,Electronics,Credit Card,Domestic,USR_0318
+BANK_TXN_0498,2026-08-14 17:12:24,35.5,Apple Store,Electronics,Google Pay,Domestic,USR_0645
+BANK_TXN_0499,2026-08-14 18:55:50,15.27,Delta Airlines,Travel & Flight,Google Pay,CA,USR_0223
+BANK_TXN_0500,2026-08-14 19:07:37,50.33,Costco,Supermarket,Apple Pay,US,USR_0776

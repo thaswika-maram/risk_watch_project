@@ -1,0 +1,381 @@
+tx_id;txn_time;amt;vendor_name;trans_type;pay_instrument;geo_origin;account_uid
+FT_TX_0001;2026-07-01 03:16:43;85.95;DoorDash;Dining;Debit Card;Domestic;USR_0861
+FT_TX_0002;2026-07-01 09:10:29;9.61;Spotify;Subscription;Debit Card;CA;USR_0544
+FT_TX_0003;2026-07-01 11:16:36;1870.15;Home Depot;Retail;Debit Card;Domestic;USR_0457
+FT_TX_0004;2026-07-01 11:28:11;40.29;CVS Pharmacy;Retail;Apple Pay;UK;USR_0227
+FT_TX_0005;2026-07-01 12:19:51;67.75;Target;Retail;Apple Pay;US;USR_0068
+FT_TX_0006;2026-07-01 18:48:03;17.65;Starbucks;Dining;Apple Pay;CA;USR_0132
+FT_TX_0007;2026-07-01 21:35:24;100.89;Uber;Travel & Flight;Google Pay;Domestic;USR_0070
+FT_TX_0008;2026-07-02 02:55:52;872.17;Coinbase Pro Instant;Cryptocurrency;Crypto;Offshore;USR_BURST_ATTACK
+FT_TX_0009;2026-07-02 09:11:50;104.15;Spotify;Subscription;Google Pay;Domestic;USR_0895
+FT_TX_0010;2026-07-02 12:20:31;163.57;Delta Airlines;Travel & Flight;Debit Card;CA;USR_0865
+FT_TX_0011;2026-07-02 12:20:32;84.24;Best Buy;Electronics;Apple Pay;US;USR_0604
+FT_TX_0012;2026-07-02 13:49:02;36.97;Walmart;Supermarket;Google Pay;US;USR_0334
+FT_TX_0013;2026-07-02 15:07:15;32.64;Steam Games;Online Gaming;Debit Card;Domestic;USR_0030
+FT_TX_0014;2026-07-02 17:51:06;503.83;Whole Foods;Groceries;Apple Pay;US;USR_0357
+FT_TX_0015;2026-07-02 19:53:16;203.34;Costco;Supermarket;Google Pay;UK;USR_0852
+FT_TX_0016;2026-07-03 06:45:00;24.47;Netflix;Subscription;Credit Card;CA;USR_0821
+FT_TX_0017;2026-07-03 10:45:27;27.06;Costco;Supermarket;Credit Card;CA;USR_0741
+FT_TX_0018;2026-07-03 11:47:41;35.78;Amazon;Retail;Credit Card;Domestic;USR_0642
+FT_TX_0019;2026-07-03 12:13:35;26.1;CVS Pharmacy;Retail;Debit Card;UK;USR_0828
+FT_TX_0020;2026-07-03 13:24:10;35.56;Shell Gas;Gas Station;Virtual Card;Domestic;USR_0389
+FT_TX_0021;2026-07-03 13:59:53;1.52;Spotify;Subscription;Apple Pay;CA;USR_0676
+FT_TX_0022;2026-07-03 15:39:04;25.88;Home Depot;Retail;Apple Pay;CA;USR_0375
+FT_TX_0023;2026-07-03 17:01:54;19.3;Delta Airlines;Travel & Flight;Google Pay;Domestic;USR_0564
+FT_TX_0024;2026-07-03 17:18:45;52.59;Target;Retail;Debit Card;Domestic;USR_0034
+FT_TX_0025;2026-07-03 18:08:01;1.92;Delta Airlines;Travel & Flight;Credit Card;CA;USR_0376
+FT_TX_0026;2026-07-03 20:18:28;37.03;Walmart;Supermarket;Google Pay;UK;USR_0811
+FT_TX_0027;2026-07-04 04:59:26;3.57;Best Buy;Electronics;Debit Card;UK;USR_0598
+FT_TX_0028;2026-07-04 10:08:14;56.86;Home Depot;Retail;Debit Card;US;USR_0197
+FT_TX_0029;2026-07-04 10:30:47;25.7;Delta Airlines;Travel & Flight;Apple Pay;Domestic;USR_0143
+FT_TX_0030;2026-07-04 12:57:59;34.32;Steam Games;Online Gaming;Google Pay;UK;USR_0825
+FT_TX_0031;2026-07-04 15:36:59;126.44;Delta Airlines;Travel & Flight;Apple Pay;UK;USR_0281
+FT_TX_0032;2026-07-04 15:44:10;250.43;Apple Store;Electronics;Credit Card;UK;USR_0752
+FT_TX_0033;2026-07-04 17:25:23;397.19;Shell Gas;Gas Station;Debit Card;UK;USR_0543
+FT_TX_0034;2026-07-04 19:29:30;8.1;Delta Airlines;Travel & Flight;Debit Card;UK;USR_0351
+FT_TX_0035;2026-07-04 20:04:31;72.39;Uber;Travel & Flight;Credit Card;Domestic;USR_0348
+FT_TX_0036;2026-07-05 01:54:16;54.27;Amazon;Retail;Debit Card;Domestic;USR_0336
+FT_TX_0037;2026-07-05 05:17:34;1.31;Target;Retail;Credit Card;UK;USR_0570
+FT_TX_0038;2026-07-05 10:27:29;6.78;Amazon;Retail;Credit Card;Cross-Border;USR_0108
+FT_TX_0039;2026-07-05 10:50:25;16.78;Delta Airlines;Travel & Flight;Apple Pay;CA;USR_0701
+FT_TX_0040;2026-07-05 13:43:24;39.43;Home Depot;Retail;Credit Card;UK;USR_0429
+FT_TX_0041;2026-07-05 14:42:03;8.89;Steam Games;Online Gaming;Debit Card;UK;USR_0318
+FT_TX_0042;2026-07-05 14:54:04;27.5;Home Depot;Retail;Apple Pay;CA;USR_0329
+FT_TX_0043;2026-07-05 15:54:09;50.14;DoorDash;Dining;Apple Pay;UK;USR_0501
+FT_TX_0044;2026-07-05 15:59:55;93.94;Uber;Travel & Flight;Credit Card;UK;USR_0889
+FT_TX_0045;2026-07-05 17:25:42;192.94;Starbucks;Dining;Debit Card;Domestic;USR_0024
+FT_TX_0046;2026-07-05 18:31:39;64.19;Nike Store;Retail;Credit Card;CA;USR_0803
+FT_TX_0047;2026-07-05 18:43:22;33.85;CVS Pharmacy;Retail;Apple Pay;UK;USR_0224
+FT_TX_0048;2026-07-05 20:33:50;4.5;Shell Gas;Gas Station;Debit Card;CA;USR_0440
+FT_TX_0049;2026-07-05 22:11:00;143.09;Target;Retail;Apple Pay;CA;USR_0062
+FT_TX_0050;2026-07-06 04:29:47;2600.56;BitPay Escrow;Cryptocurrency;Wire Transfer;Offshore;USR_0622
+FT_TX_0051;2026-07-06 06:29:03;32.91;Amazon;Retail;Google Pay;US;USR_0413
+FT_TX_0052;2026-07-06 08:45:37;57.57;Apple Store;Electronics;Apple Pay;US;USR_0722
+FT_TX_0053;2026-07-06 14:39:05;74.38;Steam Games;Online Gaming;Prepaid Card;Domestic;USR_0628
+FT_TX_0054;2026-07-06 17:45:42;37.66;Walmart;Supermarket;Prepaid Card;CA;USR_0012
+FT_TX_0055;2026-07-06 22:13:52;60.62;Nike Store;Retail;Apple Pay;US;USR_0034
+FT_TX_0056;2026-07-07 07:36:15;66.7;Uber;Travel & Flight;Debit Card;US;USR_0273
+FT_TX_0057;2026-07-07 07:36:50;14.51;DoorDash;Dining;Google Pay;CA;USR_0003
+FT_TX_0058;2026-07-07 10:33:18;18.25;Home Depot;Retail;Debit Card;UK;USR_0404
+FT_TX_0059;2026-07-07 11:49:10;8.04;Home Depot;Retail;Google Pay;US;USR_0463
+FT_TX_0060;2026-07-07 13:17:17;7.33;Netflix;Subscription;Debit Card;Domestic;USR_0467
+FT_TX_0061;2026-07-07 18:01:02;48.24;Walmart;Supermarket;Debit Card;CA;USR_0344
+FT_TX_0062;2026-07-08 00:52:03;1.87;Uber;Travel & Flight;Credit Card;Domestic;USR_0267
+FT_TX_0063;2026-07-08 03:58:38;21.21;Apple Store;Electronics;Credit Card;Domestic;USR_0232
+FT_TX_0064;2026-07-08 10:01:31;19.91;Netflix;Subscription;Credit Card;CA;USR_0266
+FT_TX_0065;2026-07-08 11:40:41;17.87;Best Buy;Electronics;Google Pay;CA;USR_0037
+FT_TX_0066;2026-07-08 12:23:52;12.54;Home Depot;Retail;Credit Card;CA;USR_0640
+FT_TX_0067;2026-07-08 13:01:50;3.75;Best Buy;Electronics;Apple Pay;US;USR_0145
+FT_TX_0068;2026-07-08 15:14:47;260.61;Home Depot;Retail;Apple Pay;US;USR_0330
+FT_TX_0069;2026-07-08 16:13:44;18.79;Netflix;Subscription;Google Pay;Domestic;USR_0603
+FT_TX_0070;2026-07-08 18:34:06;41.1;Netflix;Subscription;Apple Pay;High-Risk Intl;USR_0604
+FT_TX_0071;2026-07-09 05:26:44;89.48;Apple Store;Electronics;Credit Card;Domestic;USR_0651
+FT_TX_0072;2026-07-09 07:00:31;37.25;Apple Store;Electronics;Credit Card;CA;USR_0728
+FT_TX_0073;2026-07-09 09:03:10;50.49;Home Depot;Retail;Debit Card;CA;USR_0534
+FT_TX_0074;2026-07-09 09:37:39;14.24;Target;Retail;Credit Card;US;USR_0724
+FT_TX_0075;2026-07-09 11:04:52;1605.91;Apple Store;Electronics;Debit Card;UK;USR_0086
+FT_TX_0076;2026-07-09 11:24:14;9.21;DoorDash;Dining;Credit Card;Domestic;USR_0445
+FT_TX_0077;2026-07-09 15:15:35;35.77;Walmart;Supermarket;Debit Card;CA;USR_0581
+FT_TX_0078;2026-07-09 16:03:00;255.28;Home Depot;Retail;Debit Card;VPN;USR_0189
+FT_TX_0079;2026-07-10 05:41:51;2946.51;Apex Electronics HK;Electronics;Crypto;Panama;USR_0851
+FT_TX_0080;2026-07-10 10:51:03;134.51;Costco;Supermarket;Apple Pay;UK;USR_0640
+FT_TX_0081;2026-07-10 14:29:05;2.86;Spotify;Subscription;Debit Card;US;USR_0375
+FT_TX_0082;2026-07-10 16:10:01;3.12;Starbucks;Dining;Google Pay;Domestic;USR_0522
+FT_TX_0083;2026-07-10 19:01:27;10.68;Steam Games;Online Gaming;Debit Card;UK;USR_0307
+FT_TX_0084;2026-07-11 05:37:21;18.27;Steam Games;Online Gaming;Apple Pay;High-Risk Intl;USR_0701
+FT_TX_0085;2026-07-11 07:51:56;40.22;Nike Store;Retail;Google Pay;UK;USR_0620
+FT_TX_0086;2026-07-11 09:32:07;142.65;CVS Pharmacy;Retail;Debit Card;Domestic;USR_0556
+FT_TX_0087;2026-07-11 10:04:43;64.02;Best Buy;Electronics;Credit Card;CA;USR_0472
+FT_TX_0088;2026-07-11 10:11:45;23.22;Target;Retail;Apple Pay;US;USR_0191
+FT_TX_0089;2026-07-11 12:51:30;73.62;Home Depot;Retail;Apple Pay;UK;USR_0618
+FT_TX_0090;2026-07-11 14:08:54;104.16;Spotify;Subscription;Debit Card;UK;USR_0197
+FT_TX_0091;2026-07-11 14:27:08;3.65;Target;Retail;Apple Pay;Domestic;USR_0815
+FT_TX_0092;2026-07-11 14:38:45;20.03;Netflix;Subscription;Apple Pay;UK;USR_0604
+FT_TX_0093;2026-07-11 14:57:52;152.97;Nike Store;Retail;Apple Pay;CA;USR_0268
+FT_TX_0094;2026-07-11 17:16:36;122.95;Steam Games;Online Gaming;Google Pay;Domestic;USR_0637
+FT_TX_0095;2026-07-11 22:53:45;2786.33;Steam Games;Online Gaming;Apple Pay;UK;USR_0428
+FT_TX_0096;2026-07-12 07:54:09;131.16;Steam Games;Online Gaming;Google Pay;UK;USR_0056
+FT_TX_0097;2026-07-12 08:29:00;23.14;Shell Gas;Gas Station;Apple Pay;US;USR_0482
+FT_TX_0098;2026-07-12 08:34:29;55.93;Costco;Supermarket;Apple Pay;US;USR_0208
+FT_TX_0099;2026-07-12 11:29:15;45.12;Whole Foods;Groceries;Debit Card;UK;USR_0069
+FT_TX_0100;2026-07-12 15:09:53;92.99;Steam Games;Online Gaming;Apple Pay;CA;USR_0291
+FT_TX_0101;2026-07-12 16:58:06;119.6;Costco;Supermarket;Google Pay;US;USR_0274
+FT_TX_0102;2026-07-12 20:01:04;49.85;Steam Games;Online Gaming;Debit Card;UK;USR_0256
+FT_TX_0103;2026-07-13 03:26:31;3680.29;BitPay Escrow;Cryptocurrency;Crypto;Offshore;USR_0485
+FT_TX_0104;2026-07-13 04:00:44;171.89;Home Depot;Retail;Debit Card;Domestic;USR_0833
+FT_TX_0105;2026-07-13 09:43:43;23.65;Uber;Travel & Flight;Debit Card;US;USR_0534
+FT_TX_0106;2026-07-13 10:34:31;70.99;Starbucks;Dining;Apple Pay;CA;USR_0195
+FT_TX_0107;2026-07-13 16:49:11;47.53;Steam Games;Online Gaming;Google Pay;CA;USR_0537
+FT_TX_0108;2026-07-13 19:51:54;43.74;Uber;Travel & Flight;Google Pay;US;USR_0662
+FT_TX_0109;2026-07-14 03:03:46;50.07;Shell Gas;Gas Station;Apple Pay;CA;USR_0608
+FT_TX_0110;2026-07-14 06:10:33;20.79;Nike Store;Retail;Debit Card;US;USR_0645
+FT_TX_0111;2026-07-14 06:35:07;18.24;Costco;Supermarket;Google Pay;UK;USR_0007
+FT_TX_0112;2026-07-14 08:29:11;31.23;Uber;Travel & Flight;Debit Card;VPN;USR_0071
+FT_TX_0113;2026-07-14 08:34:40;29.21;Spotify;Subscription;Google Pay;Domestic;USR_0101
+FT_TX_0114;2026-07-14 09:11:19;7.59;Apple Store;Electronics;Credit Card;UK;USR_0883
+FT_TX_0115;2026-07-14 10:31:20;16.69;DoorDash;Dining;Apple Pay;US;USR_0323
+FT_TX_0116;2026-07-14 11:22:10;51.57;Shell Gas;Gas Station;Debit Card;Domestic;USR_0624
+FT_TX_0117;2026-07-14 11:45:26;199.03;Nike Store;Retail;Credit Card;Domestic;USR_0146
+FT_TX_0118;2026-07-14 12:09:58;201.19;Spotify;Subscription;Google Pay;CA;USR_0154
+FT_TX_0119;2026-07-14 12:10:23;4.0;Shell Gas;Gas Station;Debit Card;Domestic;USR_0625
+FT_TX_0120;2026-07-14 16:15:24;55.4;Nike Store;Retail;Prepaid Card;US;USR_0583
+FT_TX_0121;2026-07-14 16:28:13;4.03;Shell Gas;Gas Station;Debit Card;Domestic;USR_0150
+FT_TX_0122;2026-07-14 18:32:08;18.59;Starbucks;Dining;Credit Card;Domestic;USR_0399
+FT_TX_0123;2026-07-14 18:50:15;42.28;Steam Games;Online Gaming;Google Pay;UK;USR_0165
+FT_TX_0124;2026-07-14 18:54:35;23.91;Home Depot;Retail;Debit Card;CA;USR_0003
+FT_TX_0125;2026-07-14 21:42:18;84.24;Home Depot;Retail;Debit Card;US;USR_0480
+FT_TX_0126;2026-07-14 23:48:43;45.45;Amazon;Retail;Debit Card;US;USR_0104
+FT_TX_0127;2026-07-15 01:37:39;280.43;Whole Foods;Groceries;Debit Card;UK;USR_0733
+FT_TX_0128;2026-07-15 10:32:44;529.63;Amazon;Retail;Credit Card;VPN;USR_0333
+FT_TX_0129;2026-07-15 10:50:46;169.37;Steam Games;Online Gaming;Google Pay;Domestic;USR_0724
+FT_TX_0130;2026-07-15 11:30:08;305.95;Target;Retail;Debit Card;US;USR_0665
+FT_TX_0131;2026-07-15 13:53:27;100.6;Starbucks;Dining;Credit Card;High-Risk Intl;USR_0275
+FT_TX_0132;2026-07-15 15:52:07;49.49;Delta Airlines;Travel & Flight;Debit Card;US;USR_0398
+FT_TX_0133;2026-07-16 06:07:25;12.58;Amazon;Retail;Apple Pay;UK;USR_0100
+FT_TX_0134;2026-07-16 06:15:13;292.48;Spotify;Subscription;Google Pay;US;USR_0032
+FT_TX_0135;2026-07-16 08:41:16;19.94;Starbucks;Dining;Google Pay;UK;USR_0010
+FT_TX_0136;2026-07-16 09:19:11;90.21;Uber;Travel & Flight;Debit Card;Domestic;USR_0451
+FT_TX_0137;2026-07-16 11:13:37;21.12;Whole Foods;Groceries;Credit Card;CA;USR_0341
+FT_TX_0138;2026-07-16 11:23:57;42.45;Steam Games;Online Gaming;Debit Card;CA;USR_0278
+FT_TX_0139;2026-07-16 13:54:21;19.93;Delta Airlines;Travel & Flight;Debit Card;CA;USR_0873
+FT_TX_0140;2026-07-16 14:36:27;55.12;Steam Games;Online Gaming;Google Pay;Domestic;USR_0216
+FT_TX_0141;2026-07-16 17:26:03;29.07;Walmart;Supermarket;Apple Pay;CA;USR_0113
+FT_TX_0142;2026-07-17 01:23:36;3500.45;Global Remit Express;Wire Transfer;Wire Transfer;Offshore;USR_0818
+FT_TX_0143;2026-07-17 06:54:48;300.71;Amazon;Retail;Google Pay;Domestic;USR_0585
+FT_TX_0144;2026-07-17 09:29:09;26.71;Best Buy;Electronics;Google Pay;US;USR_0867
+FT_TX_0145;2026-07-17 09:44:54;16.59;Nike Store;Retail;Credit Card;Domestic;USR_0017
+FT_TX_0146;2026-07-17 11:29:44;51.53;Steam Games;Online Gaming;Google Pay;US;USR_0027
+FT_TX_0147;2026-07-17 12:21:42;27.69;Netflix;Subscription;Google Pay;Domestic;USR_0899
+FT_TX_0148;2026-07-17 12:55:06;4.16;Shell Gas;Gas Station;Google Pay;US;USR_0266
+FT_TX_0149;2026-07-17 14:25:03;69.23;Best Buy;Electronics;Apple Pay;CA;USR_0884
+FT_TX_0150;2026-07-17 16:19:44;191.67;Home Depot;Retail;Debit Card;CA;USR_0575
+FT_TX_0151;2026-07-17 19:44:10;35.71;Uber;Travel & Flight;Debit Card;US;USR_0522
+FT_TX_0152;2026-07-17 20:48:30;2.57;Nike Store;Retail;Google Pay;Domestic;USR_0157
+FT_TX_0153;2026-07-18 03:20:01;130.75;CVS Pharmacy;Retail;Apple Pay;Domestic;USR_0404
+FT_TX_0154;2026-07-18 05:27:37;47.26;Delta Airlines;Travel & Flight;Bank Transfer;CA;USR_0286
+FT_TX_0155;2026-07-18 09:54:27;127.63;Apple Store;Electronics;Debit Card;CA;USR_0221
+FT_TX_0156;2026-07-18 12:04:03;270.55;Costco;Supermarket;Debit Card;UK;USR_0071
+FT_TX_0157;2026-07-18 13:27:00;15.45;Home Depot;Retail;Apple Pay;UK;USR_0215
+FT_TX_0158;2026-07-18 13:55:03;18.22;Starbucks;Dining;Apple Pay;EU;USR_0207
+FT_TX_0159;2026-07-18 16:28:54;61.7;DoorDash;Dining;Credit Card;CA;USR_0185
+FT_TX_0160;2026-07-18 16:32:39;20.35;Steam Games;Online Gaming;Debit Card;CA;USR_0479
+FT_TX_0161;2026-07-18 18:02:23;37.54;Steam Games;Online Gaming;Google Pay;US;USR_0757
+FT_TX_0162;2026-07-18 19:22:02;9.95;Steam Games;Online Gaming;Debit Card;Domestic;USR_0600
+FT_TX_0163;2026-07-18 19:56:17;8.61;Costco;Supermarket;Apple Pay;US;USR_0064
+FT_TX_0164;2026-07-18 20:29:34;7.89;Walmart;Supermarket;Credit Card;UK;USR_0485
+FT_TX_0165;2026-07-18 22:31:52;37.95;Netflix;Subscription;Google Pay;US;USR_0233
+FT_TX_0166;2026-07-19 02:58:53;88.4;Uber;Travel & Flight;Prepaid Card;US;USR_0653
+FT_TX_0167;2026-07-19 09:00:16;66.27;Netflix;Subscription;Apple Pay;EU;USR_0899
+FT_TX_0168;2026-07-19 13:16:29;106.65;Walmart;Supermarket;Credit Card;Domestic;USR_0353
+FT_TX_0169;2026-07-19 13:22:02;267.24;CVS Pharmacy;Retail;Apple Pay;UK;USR_0470
+FT_TX_0170;2026-07-19 13:23:42;13.05;Whole Foods;Groceries;Debit Card;US;USR_0579
+FT_TX_0171;2026-07-19 14:26:50;1559.99;Home Depot;Retail;Apple Pay;Domestic;USR_0691
+FT_TX_0172;2026-07-19 15:40:11;19.41;Apple Store;Electronics;Apple Pay;Domestic;USR_0768
+FT_TX_0173;2026-07-19 16:33:25;28.2;Walmart;Supermarket;Google Pay;US;USR_0150
+FT_TX_0174;2026-07-19 17:45:51;54.85;Walmart;Supermarket;Debit Card;Domestic;USR_0290
+FT_TX_0175;2026-07-19 18:21:50;10.8;CVS Pharmacy;Retail;Google Pay;Domestic;USR_0386
+FT_TX_0176;2026-07-20 10:23:14;33.86;Nike Store;Retail;Apple Pay;UK;USR_0805
+FT_TX_0177;2026-07-20 13:10:05;23.69;Best Buy;Electronics;Google Pay;US;USR_0371
+FT_TX_0178;2026-07-20 13:27:59;46.26;CVS Pharmacy;Retail;Credit Card;CA;USR_0590
+FT_TX_0179;2026-07-20 16:09:16;35.1;Costco;Supermarket;Google Pay;CA;USR_0732
+FT_TX_0180;2026-07-20 16:25:40;22.42;Amazon;Retail;Debit Card;Cross-Border;USR_0547
+FT_TX_0181;2026-07-20 16:36:11;38.17;Uber;Travel & Flight;Credit Card;CA;USR_0080
+FT_TX_0182;2026-07-20 17:45:48;38.66;Netflix;Subscription;Google Pay;Domestic;USR_0069
+FT_TX_0183;2026-07-20 18:29:00;16.1;DoorDash;Dining;Google Pay;US;USR_0157
+FT_TX_0184;2026-07-20 20:01:39;37.58;Uber;Travel & Flight;Apple Pay;UK;USR_0645
+FT_TX_0185;2026-07-21 01:47:15;143.75;Spotify;Subscription;Google Pay;UK;USR_0737
+FT_TX_0186;2026-07-21 08:48:58;87.53;Target;Retail;Google Pay;UK;USR_0108
+FT_TX_0187;2026-07-21 09:16:19;11.88;Netflix;Subscription;Google Pay;UK;USR_0367
+FT_TX_0188;2026-07-21 15:15:18;23.54;Netflix;Subscription;Apple Pay;US;USR_0668
+FT_TX_0189;2026-07-21 15:57:48;88.9;Apple Store;Electronics;Debit Card;US;USR_0418
+FT_TX_0190;2026-07-22 02:12:51;45.52;Netflix;Subscription;Google Pay;Cross-Border;USR_0251
+FT_TX_0191;2026-07-22 07:07:03;21.89;Walmart;Supermarket;Debit Card;CA;USR_0724
+FT_TX_0192;2026-07-22 09:34:54;182.38;Nike Store;Retail;Google Pay;UK;USR_0892
+FT_TX_0193;2026-07-22 09:47:17;24.32;CVS Pharmacy;Retail;Debit Card;CA;USR_0549
+FT_TX_0194;2026-07-22 11:00:58;69.2;Target;Retail;Google Pay;CA;USR_0681
+FT_TX_0195;2026-07-22 12:21:29;30.46;CVS Pharmacy;Retail;Apple Pay;Domestic;USR_0565
+FT_TX_0196;2026-07-22 14:04:51;1.79;Spotify;Subscription;Apple Pay;Domestic;USR_0002
+FT_TX_0197;2026-07-22 14:12:43;13.29;Nike Store;Retail;Debit Card;CA;USR_0789
+FT_TX_0198;2026-07-22 15:27:11;30.13;Apple Store;Electronics;Google Pay;UK;USR_0339
+FT_TX_0199;2026-07-22 15:48:35;53.74;Shell Gas;Gas Station;Credit Card;CA;USR_0338
+FT_TX_0200;2026-07-22 15:53:54;33.53;Best Buy;Electronics;Credit Card;US;USR_0298
+FT_TX_0201;2026-07-22 16:57:28;17.86;Amazon;Retail;Debit Card;Domestic;USR_0774
+FT_TX_0202;2026-07-22 17:28:42;23.99;Amazon;Retail;Apple Pay;UK;USR_0749
+FT_TX_0203;2026-07-23 00:27:54;33.8;Starbucks;Dining;Apple Pay;US;USR_0891
+FT_TX_0204;2026-07-23 01:24:47;32.79;Apple Store;Electronics;Debit Card;UK;USR_0058
+FT_TX_0205;2026-07-23 11:54:38;67.08;Delta Airlines;Travel & Flight;Apple Pay;Domestic;USR_0879
+FT_TX_0206;2026-07-23 11:59:52;1.92;Steam Games;Online Gaming;Debit Card;Domestic;USR_0378
+FT_TX_0207;2026-07-23 12:20:58;16.33;Whole Foods;Groceries;Credit Card;UK;USR_0024
+FT_TX_0208;2026-07-23 13:42:33;52.63;Whole Foods;Groceries;Debit Card;UK;USR_0600
+FT_TX_0209;2026-07-23 14:17:51;18.25;Walmart;Supermarket;Apple Pay;CA;USR_0440
+FT_TX_0210;2026-07-23 14:55:09;27.79;Best Buy;Electronics;Debit Card;Domestic;USR_0720
+FT_TX_0211;2026-07-23 15:18:53;48.38;Steam Games;Online Gaming;Virtual Card;CA;USR_0225
+FT_TX_0212;2026-07-23 18:56:25;113.67;Shell Gas;Gas Station;Credit Card;CA;USR_0677
+FT_TX_0213;2026-07-23 19:22:06;68.76;DoorDash;Dining;Credit Card;US;USR_0743
+FT_TX_0214;2026-07-23 21:34:21;58.99;Amazon;Retail;Google Pay;CA;USR_0440
+FT_TX_0215;2026-07-24 03:43:49;2022.56;Binance Crypto OTC;Cryptocurrency;Wire Transfer;Offshore;USR_0513
+FT_TX_0216;2026-07-24 10:12:22;43.65;Amazon;Retail;Google Pay;Cross-Border;USR_0067
+FT_TX_0217;2026-07-24 10:23:07;31.09;Target;Retail;Debit Card;CA;USR_0150
+FT_TX_0218;2026-07-24 11:50:23;82.09;Apple Store;Electronics;Credit Card;UK;USR_0317
+FT_TX_0219;2026-07-24 12:21:16;40.53;Costco;Supermarket;Debit Card;UK;USR_0352
+FT_TX_0220;2026-07-24 12:58:47;223.85;Nike Store;Retail;Credit Card;UK;USR_0883
+FT_TX_0221;2026-07-24 15:04:05;67.33;Home Depot;Retail;Apple Pay;Domestic;USR_0732
+FT_TX_0222;2026-07-24 16:19:02;118.57;Delta Airlines;Travel & Flight;Apple Pay;UK;USR_0535
+FT_TX_0223;2026-07-24 19:54:17;20.33;Best Buy;Electronics;Apple Pay;Domestic;USR_0258
+FT_TX_0224;2026-07-24 20:30:26;76.3;DoorDash;Dining;Google Pay;UK;USR_0184
+FT_TX_0225;2026-07-25 12:06:05;90.08;Home Depot;Retail;Credit Card;UK;USR_0016
+FT_TX_0226;2026-07-25 14:26:05;1.73;Netflix;Subscription;Virtual Card;VPN;USR_0521
+FT_TX_0227;2026-07-25 14:56:57;7.44;Walmart;Supermarket;Debit Card;US;USR_0598
+FT_TX_0228;2026-07-25 15:12:36;10.15;Amazon;Retail;Apple Pay;Domestic;USR_0894
+FT_TX_0229;2026-07-25 18:21:21;5.62;Best Buy;Electronics;Google Pay;US;USR_0080
+FT_TX_0230;2026-07-25 22:27:09;38.26;Target;Retail;Credit Card;Domestic;USR_0747
+FT_TX_0231;2026-07-26 02:54:50;28.76;Steam Games;Online Gaming;Apple Pay;UK;USR_0228
+FT_TX_0232;2026-07-26 07:16:59;64.27;Uber;Travel & Flight;Google Pay;US;USR_0335
+FT_TX_0233;2026-07-26 13:12:15;61.7;CVS Pharmacy;Retail;Google Pay;Domestic;USR_0672
+FT_TX_0234;2026-07-26 13:20:45;22.18;Delta Airlines;Travel & Flight;Debit Card;US;USR_0006
+FT_TX_0235;2026-07-26 18:15:01;30.62;CVS Pharmacy;Retail;Debit Card;CA;USR_0431
+FT_TX_0236;2026-07-27 00:45:45;114.88;Best Buy;Electronics;Prepaid Card;Domestic;USR_0211
+FT_TX_0237;2026-07-27 08:20:40;22.82;Apple Store;Electronics;Google Pay;CA;USR_0278
+FT_TX_0238;2026-07-27 11:57:54;8.14;DoorDash;Dining;Debit Card;US;USR_0423
+FT_TX_0239;2026-07-27 12:08:05;12.47;Amazon;Retail;Virtual Card;UK;USR_0722
+FT_TX_0240;2026-07-27 17:06:36;44.76;Costco;Supermarket;Debit Card;UK;USR_0201
+FT_TX_0241;2026-07-27 18:48:45;75.04;Spotify;Subscription;Credit Card;US;USR_0372
+FT_TX_0242;2026-07-27 18:57:18;51.26;Walmart;Supermarket;Google Pay;UK;USR_0352
+FT_TX_0243;2026-07-28 02:13:09;36.63;Best Buy;Electronics;Debit Card;UK;USR_0062
+FT_TX_0244;2026-07-28 11:12:01;341.22;Whole Foods;Groceries;Credit Card;US;USR_0600
+FT_TX_0245;2026-07-28 15:04:25;19.86;Whole Foods;Groceries;Apple Pay;UK;USR_0280
+FT_TX_0246;2026-07-28 16:17:39;14.57;DoorDash;Dining;Apple Pay;UK;USR_0231
+FT_TX_0247;2026-07-28 18:11:39;42.78;Spotify;Subscription;Google Pay;US;USR_0591
+FT_TX_0248;2026-07-29 04:39:56;87.38;Best Buy;Electronics;Credit Card;CA;USR_0623
+FT_TX_0249;2026-07-29 11:43:22;26.44;Target;Retail;Apple Pay;CA;USR_0585
+FT_TX_0250;2026-07-29 14:03:31;94.36;Best Buy;Electronics;Google Pay;CA;USR_0381
+FT_TX_0251;2026-07-29 15:49:54;11.32;CVS Pharmacy;Retail;Debit Card;CA;USR_0153
+FT_TX_0252;2026-07-29 18:16:13;59.98;DoorDash;Dining;Credit Card;CA;USR_0046
+FT_TX_0253;2026-07-29 18:53:07;72.06;Spotify;Subscription;Google Pay;Domestic;USR_0626
+FT_TX_0254;2026-07-30 10:34:27;186.15;Uber;Travel & Flight;Credit Card;CA;USR_0804
+FT_TX_0255;2026-07-30 12:39:56;73.42;Target;Retail;Debit Card;Domestic;USR_0494
+FT_TX_0256;2026-07-30 13:59:16;16.81;Walmart;Supermarket;Credit Card;CA;USR_0283
+FT_TX_0257;2026-07-30 14:51:40;52.46;Home Depot;Retail;Credit Card;Domestic;USR_0611
+FT_TX_0258;2026-07-30 14:54:06;9.4;Steam Games;Online Gaming;Google Pay;US;USR_0003
+FT_TX_0259;2026-07-30 15:08:19;69.84;Amazon;Retail;Google Pay;CA;USR_0583
+FT_TX_0260;2026-07-30 15:16:54;38.59;Costco;Supermarket;Apple Pay;US;USR_0628
+FT_TX_0261;2026-07-30 16:32:27;102.02;Apple Store;Electronics;Google Pay;US;USR_0700
+FT_TX_0262;2026-07-30 17:33:55;26.85;Nike Store;Retail;Credit Card;UK;USR_0104
+FT_TX_0263;2026-07-30 18:01:58;65.6;DoorDash;Dining;Debit Card;Domestic;USR_0494
+FT_TX_0264;2026-07-30 19:08:07;5.69;Starbucks;Dining;Credit Card;US;USR_0074
+FT_TX_0265;2026-07-30 20:51:01;3.93;Steam Games;Online Gaming;Credit Card;CA;USR_0387
+FT_TX_0266;2026-07-30 22:53:07;38.37;DoorDash;Dining;Debit Card;CA;USR_0619
+FT_TX_0267;2026-07-31 06:07:39;23.4;Costco;Supermarket;Apple Pay;CA;USR_0585
+FT_TX_0268;2026-07-31 08:07:12;6.74;Apple Store;Electronics;Apple Pay;Domestic;USR_0776
+FT_TX_0269;2026-07-31 10:08:40;39.86;Spotify;Subscription;Credit Card;Domestic;USR_0348
+FT_TX_0270;2026-07-31 13:38:00;18.01;Spotify;Subscription;Google Pay;UK;USR_0810
+FT_TX_0271;2026-07-31 14:11:08;8.5;Steam Games;Online Gaming;Debit Card;UK;USR_0262
+FT_TX_0272;2026-07-31 15:58:39;91.97;Walmart;Supermarket;Virtual Card;Domestic;USR_0846
+FT_TX_0273;2026-07-31 16:38:46;28.56;Walmart;Supermarket;Debit Card;CA;USR_0493
+FT_TX_0274;2026-08-01 06:54:19;41.03;Netflix;Subscription;Google Pay;Domestic;USR_0869
+FT_TX_0275;2026-08-01 08:57:40;15.21;Shell Gas;Gas Station;Google Pay;Domestic;USR_0575
+FT_TX_0276;2026-08-01 10:41:26;25.16;Amazon;Retail;Debit Card;CA;USR_0555
+FT_TX_0277;2026-08-01 13:35:44;23.44;Apple Store;Electronics;Debit Card;US;USR_0430
+FT_TX_0278;2026-08-01 18:34:51;15.3;Steam Games;Online Gaming;Google Pay;Domestic;USR_0258
+FT_TX_0279;2026-08-02 04:43:25;50.93;Starbucks;Dining;Debit Card;CA;USR_0554
+FT_TX_0280;2026-08-02 13:18:30;2559.64;Costco;Supermarket;Google Pay;Domestic;USR_0664
+FT_TX_0281;2026-08-02 14:32:20;22.75;Delta Airlines;Travel & Flight;Apple Pay;CA;USR_0581
+FT_TX_0282;2026-08-02 15:00:27;44.03;Shell Gas;Gas Station;Debit Card;UK;USR_0897
+FT_TX_0283;2026-08-02 17:23:04;4.0;Starbucks;Dining;Apple Pay;US;USR_0125
+FT_TX_0284;2026-08-02 18:54:03;21.79;Steam Games;Online Gaming;Debit Card;UK;USR_0247
+FT_TX_0285;2026-08-03 06:55:10;52.01;Netflix;Subscription;Apple Pay;UK;USR_0037
+FT_TX_0286;2026-08-03 08:10:00;4384.72;Digital Gift Cards Direct;Gift Cards;Credit Card;Cyprus;USR_0355
+FT_TX_0287;2026-08-03 08:15:00;41.42;Target;Retail;Credit Card;CA;USR_0096
+FT_TX_0288;2026-08-03 10:46:36;68.41;Amazon;Retail;Apple Pay;US;USR_0110
+FT_TX_0289;2026-08-03 13:06:10;29.32;Costco;Supermarket;Debit Card;UK;USR_0305
+FT_TX_0290;2026-08-03 15:47:02;105.49;Apple Store;Electronics;Apple Pay;UK;USR_0670
+FT_TX_0291;2026-08-03 16:15:25;56.29;Whole Foods;Groceries;Debit Card;CA;USR_0017
+FT_TX_0292;2026-08-03 20:55:04;9.0;Amazon;Retail;Debit Card;Domestic;USR_0648
+FT_TX_0293;2026-08-04 11:09:54;14.28;Steam Games;Online Gaming;Credit Card;UK;USR_0631
+FT_TX_0294;2026-08-04 11:23:45;27.58;Steam Games;Online Gaming;Bank Transfer;UK;USR_0548
+FT_TX_0295;2026-08-04 12:23:05;3.04;Netflix;Subscription;Google Pay;Domestic;USR_0655
+FT_TX_0296;2026-08-04 13:07:51;71.3;Shell Gas;Gas Station;Google Pay;CA;USR_0782
+FT_TX_0297;2026-08-04 13:16:03;11.29;Best Buy;Electronics;Debit Card;Domestic;USR_0454
+FT_TX_0298;2026-08-04 14:05:00;24.78;CVS Pharmacy;Retail;Debit Card;US;USR_0761
+FT_TX_0299;2026-08-04 14:27:32;7.96;Target;Retail;Debit Card;CA;USR_0744
+FT_TX_0300;2026-08-05 08:54:07;58.57;CVS Pharmacy;Retail;Apple Pay;Domestic;USR_0595
+FT_TX_0301;2026-08-05 09:41:25;2806.32;Apple Store;Electronics;Google Pay;UK;USR_0680
+FT_TX_0302;2026-08-05 11:38:05;2.35;Target;Retail;Credit Card;Domestic;USR_0830
+FT_TX_0303;2026-08-05 11:50:17;28.15;Netflix;Subscription;Debit Card;US;USR_0586
+FT_TX_0304;2026-08-05 13:11:31;36.86;Netflix;Subscription;Apple Pay;UK;USR_0565
+FT_TX_0305;2026-08-05 14:07:07;21.02;Uber;Travel & Flight;Apple Pay;CA;USR_0228
+FT_TX_0306;2026-08-05 14:19:57;157.89;Amazon;Retail;Debit Card;Domestic;USR_0716
+FT_TX_0307;2026-08-05 14:22:44;1.12;Netflix;Subscription;Debit Card;UK;USR_0761
+FT_TX_0308;2026-08-05 15:21:13;39.07;Apple Store;Electronics;Google Pay;US;USR_0731
+FT_TX_0309;2026-08-05 15:55:18;27.59;Steam Games;Online Gaming;Google Pay;Domestic;USR_0144
+FT_TX_0310;2026-08-05 18:33:08;201.05;Nike Store;Retail;Google Pay;Domestic;USR_0300
+FT_TX_0311;2026-08-05 19:22:14;129.06;Walmart;Supermarket;Debit Card;US;USR_0407
+FT_TX_0312;2026-08-05 23:15:55;2022.85;Best Buy;Electronics;Debit Card;US;USR_0285
+FT_TX_0313;2026-08-05 23:51:54;36.53;Best Buy;Electronics;Debit Card;US;USR_0024
+FT_TX_0314;2026-08-06 00:42:56;35.38;Nike Store;Retail;Debit Card;UK;USR_0119
+FT_TX_0315;2026-08-06 06:37:37;38.34;Nike Store;Retail;Credit Card;UK;USR_0465
+FT_TX_0316;2026-08-06 10:09:30;50.73;Nike Store;Retail;Google Pay;US;USR_0436
+FT_TX_0317;2026-08-06 14:04:23;27.11;Best Buy;Electronics;Google Pay;UK;USR_0518
+FT_TX_0318;2026-08-06 14:45:10;106.09;CVS Pharmacy;Retail;Google Pay;Domestic;USR_0449
+FT_TX_0319;2026-08-06 16:00:25;118.67;CVS Pharmacy;Retail;Apple Pay;UK;USR_0883
+FT_TX_0320;2026-08-07 01:46:40;1983.12;Grand Royale Casino;Gambling;Wire Transfer;VPN;USR_0138
+FT_TX_0321;2026-08-07 07:32:21;58.51;Apple Store;Electronics;Credit Card;CA;USR_0799
+FT_TX_0322;2026-08-07 14:12:54;8.32;CVS Pharmacy;Retail;Google Pay;US;USR_0067
+FT_TX_0323;2026-08-07 15:18:37;54.29;Target;Retail;Google Pay;US;USR_0835
+FT_TX_0324;2026-08-07 17:59:48;122.74;Best Buy;Electronics;Apple Pay;Domestic;USR_0711
+FT_TX_0325;2026-08-07 18:24:15;52.33;Uber;Travel & Flight;Apple Pay;CA;USR_0356
+FT_TX_0326;2026-08-07 20:58:08;30.23;Amazon;Retail;Credit Card;Domestic;USR_0731
+FT_TX_0327;2026-08-07 21:21:23;37.49;Costco;Supermarket;Debit Card;US;USR_0013
+FT_TX_0328;2026-08-08 07:51:43;19.43;Shell Gas;Gas Station;Debit Card;CA;USR_0532
+FT_TX_0329;2026-08-08 10:33:20;18.1;Steam Games;Online Gaming;Google Pay;Domestic;USR_0852
+FT_TX_0330;2026-08-08 12:06:43;14.68;CVS Pharmacy;Retail;Virtual Card;UK;USR_0166
+FT_TX_0331;2026-08-08 12:22:06;34.72;Walmart;Supermarket;Apple Pay;CA;USR_0048
+FT_TX_0332;2026-08-08 14:13:37;23.59;Best Buy;Electronics;Google Pay;UK;USR_0280
+FT_TX_0333;2026-08-08 14:47:15;6.02;Amazon;Retail;Google Pay;US;USR_0342
+FT_TX_0334;2026-08-08 14:55:53;76.98;Amazon;Retail;Google Pay;UK;USR_0294
+FT_TX_0335;2026-08-08 17:39:52;143.07;Apple Store;Electronics;Debit Card;US;USR_0163
+FT_TX_0336;2026-08-08 17:53:32;23.09;CVS Pharmacy;Retail;Debit Card;CA;USR_0615
+FT_TX_0337;2026-08-09 06:07:46;21.25;Walmart;Supermarket;Debit Card;Domestic;USR_0590
+FT_TX_0338;2026-08-09 13:41:40;24.04;Best Buy;Electronics;Apple Pay;Domestic;USR_0692
+FT_TX_0339;2026-08-09 15:35:21;131.92;Target;Retail;Apple Pay;Domestic;USR_0017
+FT_TX_0340;2026-08-09 18:37:22;4.0;Whole Foods;Groceries;Debit Card;CA;USR_0729
+FT_TX_0341;2026-08-10 09:03:27;52.08;DoorDash;Dining;Credit Card;UK;USR_0771
+FT_TX_0342;2026-08-10 13:45:14;24.26;Best Buy;Electronics;Debit Card;US;USR_0874
+FT_TX_0343;2026-08-10 14:35:26;30.9;Netflix;Subscription;Credit Card;VPN;USR_0757
+FT_TX_0344;2026-08-10 16:02:21;12.62;Delta Airlines;Travel & Flight;Debit Card;US;USR_0236
+FT_TX_0345;2026-08-10 16:05:07;54.81;Walmart;Supermarket;Google Pay;CA;USR_0870
+FT_TX_0346;2026-08-10 17:31:23;40.7;Walmart;Supermarket;Credit Card;Domestic;USR_0354
+FT_TX_0347;2026-08-10 18:12:28;160.34;Steam Games;Online Gaming;Google Pay;UK;USR_0210
+FT_TX_0348;2026-08-10 19:20:40;28.74;Nike Store;Retail;Apple Pay;US;USR_0252
+FT_TX_0349;2026-08-11 03:21:26;691.01;Binance Crypto OTC;Cryptocurrency;Wire Transfer;Anonymous Proxy;USR_BURST_ATTACK
+FT_TX_0350;2026-08-11 08:05:40;3038.45;Luxury Timepieces Direct;Jewelry;Virtual Card;Offshore;USR_0762
+FT_TX_0351;2026-08-11 09:09:57;31.36;Best Buy;Electronics;Credit Card;Domestic;USR_0777
+FT_TX_0352;2026-08-11 10:50:27;7.53;Delta Airlines;Travel & Flight;Google Pay;US;USR_0364
+FT_TX_0353;2026-08-11 12:11:25;17.42;Amazon;Retail;Debit Card;US;USR_0423
+FT_TX_0354;2026-08-11 23:37:48;677.05;Offshore Wire LLC;Wire Transfer;Prepaid Card;Offshore;USR_BURST_ATTACK
+FT_TX_0355;2026-08-12 01:12:34;20.54;Shell Gas;Gas Station;Debit Card;Domestic;USR_0223
+FT_TX_0356;2026-08-12 03:39:23;1.29;Delta Airlines;Travel & Flight;Apple Pay;CA;USR_0711
+FT_TX_0357;2026-08-12 06:28:47;18.14;Spotify;Subscription;Debit Card;CA;USR_0193
+FT_TX_0358;2026-08-12 08:20:10;3.55;Target;Retail;Virtual Card;Anonymous Proxy;USR_0142
+FT_TX_0359;2026-08-12 12:18:26;29.71;CVS Pharmacy;Retail;Apple Pay;Domestic;USR_0227
+FT_TX_0360;2026-08-12 12:46:56;85.58;Amazon;Retail;Google Pay;CA;USR_0733
+FT_TX_0361;2026-08-12 13:41:53;4.77;Shell Gas;Gas Station;Google Pay;UK;USR_0438
+FT_TX_0362;2026-08-12 15:27:25;18.56;Target;Retail;Bank Transfer;Domestic;USR_0415
+FT_TX_0363;2026-08-12 16:10:13;82.79;Steam Games;Online Gaming;Apple Pay;UK;USR_0003
+FT_TX_0364;2026-08-12 19:53:22;16.45;Apple Store;Electronics;Debit Card;US;USR_0447
+FT_TX_0365;2026-08-12 22:06:27;83.07;Steam Games;Online Gaming;Apple Pay;UK;USR_0621
+FT_TX_0366;2026-08-12 22:21:30;15.12;Walmart;Supermarket;Apple Pay;CA;USR_0760
+FT_TX_0367;2026-08-13 11:59:47;19.42;Spotify;Subscription;Google Pay;Domestic;USR_0397
+FT_TX_0368;2026-08-13 13:16:58;46.99;Whole Foods;Groceries;Apple Pay;US;USR_0779
+FT_TX_0369;2026-08-13 13:19:01;30.62;CVS Pharmacy;Retail;Google Pay;US;USR_0208
+FT_TX_0370;2026-08-13 15:15:28;14.63;Shell Gas;Gas Station;Google Pay;UK;USR_0886
+FT_TX_0371;2026-08-13 17:42:08;158.38;Whole Foods;Groceries;Google Pay;US;USR_0320
+FT_TX_0372;2026-08-13 18:41:18;65.82;Shell Gas;Gas Station;Credit Card;CA;USR_0280
+FT_TX_0373;2026-08-14 02:17:50;90.6;Whole Foods;Groceries;Google Pay;Domestic;USR_0861
+FT_TX_0374;2026-08-14 04:56:48;193.54;CVS Pharmacy;Retail;Debit Card;CA;USR_0237
+FT_TX_0375;2026-08-14 07:40:17;32.43;Starbucks;Dining;Credit Card;UK;USR_0400
+FT_TX_0376;2026-08-14 10:44:22;70.5;Home Depot;Retail;Debit Card;CA;USR_0395
+FT_TX_0377;2026-08-14 11:20:48;60.0;Steam Games;Online Gaming;Credit Card;UK;USR_0563
+FT_TX_0378;2026-08-14 13:28:39;15.38;Target;Retail;Credit Card;Domestic;USR_0663
+FT_TX_0379;2026-08-14 16:14:00;138.13;Delta Airlines;Travel & Flight;Credit Card;US;USR_0848
+FT_TX_0380;2026-08-14 17:34:42;3.11;Steam Games;Online Gaming;Google Pay;UK;USR_0888
